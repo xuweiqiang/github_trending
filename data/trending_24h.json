@@ -1,136 +1,88 @@
 {
   "source": "github_trending_daily",
   "window": "24h",
-  "generated_at": "2026-12-04T18:20:24.955605+08:00",
-  "count": 16,
+  "generated_at": "2026-12-05T03:15:10.338071+08:00",
+  "count": 10,
   "items": [
     {
-      "repo": "elementalsouls/Claude-BugHunter",
-      "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "stars_today": 1422,
-      "total_stars": 34953,
-      "language": "Python",
-      "description": "Sponsor Star elementalsouls / Claude-BugHunter A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices."
-    },
-    {
-      "repo": "firecrawl/firecrawl",
-      "url": "https://github.com/firecrawl/firecrawl",
-      "stars_today": 966,
-      "total_stars": 216593,
-      "language": "TypeScript",
-      "description": "Star firecrawl / firecrawl Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
-    },
-    {
-      "repo": "obra/superpowers",
-      "url": "https://github.com/obra/superpowers",
-      "stars_today": 904,
-      "total_stars": 332542,
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "stars_today": 743,
+      "total_stars": 339357,
       "language": "Shell",
-      "description": "Sponsor Star obra / superpowers An agentic skills framework & software development methodology that works."
+      "description": "Sponsor Star mattpocock / skills Skills for Real Engineers. Straight from my .agents directory."
     },
     {
-      "repo": "XiaoYouChR/Ghost-Downloader-3",
-      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
-      "stars_today": 833,
-      "total_stars": 24581,
+      "repo": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "stars_today": 291,
+      "total_stars": 20325,
       "language": "Python",
-      "description": "Star XiaoYouChR / Ghost-Downloader-3 The only downloader you need. 下载器的集大成者。"
-    },
-    {
-      "repo": "cathrynlavery/diagram-design",
-      "url": "https://github.com/cathrynlavery/diagram-design",
-      "stars_today": 759,
-      "total_stars": 78915,
-      "language": "HTML",
-      "description": "Sponsor Star cathrynlavery / diagram-design Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop."
-    },
-    {
-      "repo": "zhouxiaoka/autoclip",
-      "url": "https://github.com/zhouxiaoka/autoclip",
-      "stars_today": 694,
-      "total_stars": 21904,
-      "language": "Python",
-      "description": "Star zhouxiaoka / autoclip AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。"
-    },
-    {
-      "repo": "mvanhorn/last30days-skill",
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "stars_today": 689,
-      "total_stars": 80475,
-      "language": "Python",
-      "description": "Star mvanhorn / last30days-skill The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources."
-    },
-    {
-      "repo": "HKUDS/CLI-Anything",
-      "url": "https://github.com/HKUDS/CLI-Anything",
-      "stars_today": 585,
-      "total_stars": 70794,
-      "language": "Python",
-      "description": "Star HKUDS / CLI-Anything \"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/"
-    },
-    {
-      "repo": "jingyaogong/minimind",
-      "url": "https://github.com/jingyaogong/minimind",
-      "stars_today": 513,
-      "total_stars": 75501,
-      "language": "Python",
-      "description": "Star jingyaogong / minimind 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours."
-    },
-    {
-      "repo": "google-labs-code/stitch-skills",
-      "url": "https://github.com/google-labs-code/stitch-skills",
-      "stars_today": 490,
-      "total_stars": 16341,
-      "language": "TypeScript",
-      "description": "Star google-labs-code / stitch-skills A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor."
-    },
-    {
-      "repo": "toeverything/AFFiNE",
-      "url": "https://github.com/toeverything/AFFiNE",
-      "stars_today": 446,
-      "total_stars": 82304,
-      "language": "TypeScript",
-      "description": "Sponsor Star toeverything / AFFiNE There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use."
-    },
-    {
-      "repo": "mjmirza/app-store-compliance",
-      "url": "https://github.com/mjmirza/app-store-compliance",
-      "stars_today": 402,
-      "total_stars": 11096,
-      "language": "Shell",
-      "description": "Sponsor Star mjmirza / app-store-compliance Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents."
-    },
-    {
-      "repo": "Tracer-Cloud/opensre",
-      "url": "https://github.com/Tracer-Cloud/opensre",
-      "stars_today": 365,
-      "total_stars": 18153,
-      "language": "Python",
-      "description": "Star Tracer-Cloud / opensre The open-source agent for CI/CD reliability."
+      "description": ""
     },
     {
       "repo": "cursor/plugins",
       "url": "https://github.com/cursor/plugins",
-      "stars_today": 290,
-      "total_stars": 21499,
+      "stars_today": 279,
+      "total_stars": 21610,
       "language": "TypeScript",
       "description": "Star cursor / plugins Cursor plugin specification and official plugins"
     },
     {
-      "repo": "openvinotoolkit/openvino",
-      "url": "https://github.com/openvinotoolkit/openvino",
-      "stars_today": 126,
-      "total_stars": 13792,
-      "language": "C++",
-      "description": "Star openvinotoolkit / openvino OpenVINO™ is an open source toolkit for optimizing and deploying AI inference"
+      "repo": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "stars_today": 222,
+      "total_stars": 17022,
+      "language": "TypeScript",
+      "description": "Star thesysdev / openui The Open Standard for Generative UI"
     },
     {
-      "repo": "nginx/nginx",
-      "url": "https://github.com/nginx/nginx",
-      "stars_today": 119,
-      "total_stars": 34406,
-      "language": "C",
-      "description": "Star nginx / nginx The official NGINX Open Source repository."
+      "repo": "TauricResearch/TradingAgents",
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "stars_today": 212,
+      "total_stars": 124968,
+      "language": "TypeScript",
+      "description": "Star TauricResearch / TradingAgents TradingAgents: Towards Agentic Finance Research"
+    },
+    {
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "stars_today": 156,
+      "total_stars": 60543,
+      "language": "TypeScript",
+      "description": "Star ChromeDevTools / chrome-devtools-mcp Chrome DevTools for coding agents"
+    },
+    {
+      "repo": "ravindu644/Droidspaces-OSS",
+      "url": "https://github.com/ravindu644/Droidspaces-OSS",
+      "stars_today": 134,
+      "total_stars": 3006,
+      "language": "Kotlin",
+      "description": "Star ravindu644 / Droidspaces-OSS A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty"
+    },
+    {
+      "repo": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "stars_today": 102,
+      "total_stars": 31248,
+      "language": "TypeScript",
+      "description": "Sponsor Star Infisical / infisical Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents."
+    },
+    {
+      "repo": "Universidade-Livre/ciencia-da-computacao",
+      "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+      "stars_today": 58,
+      "total_stars": 21268,
+      "language": "",
+      "description": "Star Universidade-Livre / ciencia-da-computacao 🎓 Um caminho para a educação autodidata em Ciência da Computação!"
+    },
+    {
+      "repo": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "stars_today": 47,
+      "total_stars": 90967,
+      "language": "C++",
+      "description": "Star bitcoin / bitcoin Bitcoin Core integration/staging tree"
     }
   ]
 }
