@@ -1,30 +1,46 @@
 {
   "source": "github_trending_daily",
   "window": "24h",
-  "generated_at": "2026-12-05T09:54:41.663014+08:00",
-  "count": 11,
+  "generated_at": "2026-12-05T18:54:25.382864+08:00",
+  "count": 14,
   "items": [
+    {
+      "repo": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "stars_today": 787,
+      "total_stars": 51384,
+      "language": "C++",
+      "description": "Sponsor Star Niko1221 / Strata Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware."
+    },
     {
       "repo": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
       "stars_today": 694,
-      "total_stars": 339575,
+      "total_stars": 339961,
       "language": "Shell",
       "description": "Sponsor Star mattpocock / skills Skills for Real Engineers. Straight from my .agents directory."
     },
     {
-      "repo": "andrewyng/openworker",
-      "url": "https://github.com/andrewyng/openworker",
-      "stars_today": 297,
-      "total_stars": 20429,
+      "repo": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "stars_today": 687,
+      "total_stars": 133950,
+      "language": "",
+      "description": "Sponsor Star VoltAgent / awesome-design-md A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI."
+    },
+    {
+      "repo": "Alishahryar1/free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "stars_today": 388,
+      "total_stars": 76837,
       "language": "Python",
-      "description": ""
+      "description": "Star Alishahryar1 / free-claude-code Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)"
     },
     {
       "repo": "cursor/plugins",
       "url": "https://github.com/cursor/plugins",
       "stars_today": 279,
-      "total_stars": 21662,
+      "total_stars": 21765,
       "language": "TypeScript",
       "description": "Star cursor / plugins Cursor plugin specification and official plugins"
     },
@@ -32,65 +48,73 @@
       "repo": "thesysdev/openui",
       "url": "https://github.com/thesysdev/openui",
       "stars_today": 231,
-      "total_stars": 17230,
+      "total_stars": 17629,
       "language": "TypeScript",
       "description": "Star thesysdev / openui The Open Standard for Generative UI"
     },
     {
-      "repo": "TauricResearch/TradingAgents",
-      "url": "https://github.com/TauricResearch/TradingAgents",
-      "stars_today": 215,
-      "total_stars": 125135,
-      "language": "TypeScript",
-      "description": "Star TauricResearch / TradingAgents TradingAgents: Towards Agentic Finance Research"
+      "repo": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "stars_today": 175,
+      "total_stars": 80946,
+      "language": "Python",
+      "description": "Sponsor Star unslothai / unsloth Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
+    },
+    {
+      "repo": "ggml-org/llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "stars_today": 169,
+      "total_stars": 137377,
+      "language": "C++",
+      "description": "Star ggml-org / llama.cpp LLM inference in C/C++"
     },
     {
       "repo": "ChromeDevTools/chrome-devtools-mcp",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "stars_today": 158,
-      "total_stars": 60617,
+      "total_stars": 60767,
       "language": "TypeScript",
       "description": "Star ChromeDevTools / chrome-devtools-mcp Chrome DevTools for coding agents"
     },
     {
-      "repo": "ravindu644/Droidspaces-OSS",
-      "url": "https://github.com/ravindu644/Droidspaces-OSS",
-      "stars_today": 135,
-      "total_stars": 3090,
-      "language": "Kotlin",
-      "description": "Star ravindu644 / Droidspaces-OSS A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty"
+      "repo": "ArnasDon/wacrm",
+      "url": "https://github.com/ArnasDon/wacrm",
+      "stars_today": 156,
+      "total_stars": 3044,
+      "language": "TypeScript",
+      "description": "Star ArnasDon / wacrm Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it."
+    },
+    {
+      "repo": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx",
+      "stars_today": 75,
+      "total_stars": 24301,
+      "language": "Python",
+      "description": "Star jundot / omlx LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar"
     },
     {
       "repo": "Infisical/infisical",
       "url": "https://github.com/Infisical/infisical",
       "stars_today": 66,
-      "total_stars": 31386,
+      "total_stars": 31565,
       "language": "TypeScript",
       "description": "Sponsor Star Infisical / infisical Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents."
-    },
-    {
-      "repo": "Universidade-Livre/ciencia-da-computacao",
-      "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
-      "stars_today": 59,
-      "total_stars": 21318,
-      "language": "",
-      "description": "Star Universidade-Livre / ciencia-da-computacao 🎓 Um caminho para a educação autodidata em Ciência da Computação!"
     },
     {
       "repo": "bitcoin/bitcoin",
       "url": "https://github.com/bitcoin/bitcoin",
       "stars_today": 49,
-      "total_stars": 91041,
+      "total_stars": 91159,
       "language": "C++",
       "description": "Star bitcoin / bitcoin Bitcoin Core integration/staging tree"
     },
     {
-      "repo": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "stars_today": 28,
-      "total_stars": 7209,
+      "repo": "figma/mcp-server-guide",
+      "url": "https://github.com/figma/mcp-server-guide",
+      "stars_today": 7,
+      "total_stars": 2279,
       "language": "Python",
-      "description": "Star BitterSecurity / Decepticon Autonomous Hacking Agent for Red Team"
+      "description": "Star figma / mcp-server-guide A guide on how to use the Figma MCP server"
     }
   ]
 }
