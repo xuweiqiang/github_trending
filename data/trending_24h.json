@@ -1,22 +1,22 @@
 {
   "source": "github_trending_daily",
   "window": "24h",
-  "generated_at": "2026-12-05T03:15:10.338071+08:00",
-  "count": 10,
+  "generated_at": "2026-12-05T09:54:41.663014+08:00",
+  "count": 11,
   "items": [
     {
       "repo": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
-      "stars_today": 743,
-      "total_stars": 339357,
+      "stars_today": 694,
+      "total_stars": 339575,
       "language": "Shell",
       "description": "Sponsor Star mattpocock / skills Skills for Real Engineers. Straight from my .agents directory."
     },
     {
       "repo": "andrewyng/openworker",
       "url": "https://github.com/andrewyng/openworker",
-      "stars_today": 291,
-      "total_stars": 20325,
+      "stars_today": 297,
+      "total_stars": 20429,
       "language": "Python",
       "description": ""
     },
@@ -24,65 +24,73 @@
       "repo": "cursor/plugins",
       "url": "https://github.com/cursor/plugins",
       "stars_today": 279,
-      "total_stars": 21610,
+      "total_stars": 21662,
       "language": "TypeScript",
       "description": "Star cursor / plugins Cursor plugin specification and official plugins"
     },
     {
       "repo": "thesysdev/openui",
       "url": "https://github.com/thesysdev/openui",
-      "stars_today": 222,
-      "total_stars": 17022,
+      "stars_today": 231,
+      "total_stars": 17230,
       "language": "TypeScript",
       "description": "Star thesysdev / openui The Open Standard for Generative UI"
     },
     {
       "repo": "TauricResearch/TradingAgents",
       "url": "https://github.com/TauricResearch/TradingAgents",
-      "stars_today": 212,
-      "total_stars": 124968,
+      "stars_today": 215,
+      "total_stars": 125135,
       "language": "TypeScript",
       "description": "Star TauricResearch / TradingAgents TradingAgents: Towards Agentic Finance Research"
     },
     {
       "repo": "ChromeDevTools/chrome-devtools-mcp",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "stars_today": 156,
-      "total_stars": 60543,
+      "stars_today": 158,
+      "total_stars": 60617,
       "language": "TypeScript",
       "description": "Star ChromeDevTools / chrome-devtools-mcp Chrome DevTools for coding agents"
     },
     {
       "repo": "ravindu644/Droidspaces-OSS",
       "url": "https://github.com/ravindu644/Droidspaces-OSS",
-      "stars_today": 134,
-      "total_stars": 3006,
+      "stars_today": 135,
+      "total_stars": 3090,
       "language": "Kotlin",
       "description": "Star ravindu644 / Droidspaces-OSS A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty"
     },
     {
       "repo": "Infisical/infisical",
       "url": "https://github.com/Infisical/infisical",
-      "stars_today": 102,
-      "total_stars": 31248,
+      "stars_today": 66,
+      "total_stars": 31386,
       "language": "TypeScript",
       "description": "Sponsor Star Infisical / infisical Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents."
     },
     {
       "repo": "Universidade-Livre/ciencia-da-computacao",
       "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
-      "stars_today": 58,
-      "total_stars": 21268,
+      "stars_today": 59,
+      "total_stars": 21318,
       "language": "",
       "description": "Star Universidade-Livre / ciencia-da-computacao 🎓 Um caminho para a educação autodidata em Ciência da Computação!"
     },
     {
       "repo": "bitcoin/bitcoin",
       "url": "https://github.com/bitcoin/bitcoin",
-      "stars_today": 47,
-      "total_stars": 90967,
+      "stars_today": 49,
+      "total_stars": 91041,
       "language": "C++",
       "description": "Star bitcoin / bitcoin Bitcoin Core integration/staging tree"
+    },
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "stars_today": 28,
+      "total_stars": 7209,
+      "language": "Python",
+      "description": "Star BitterSecurity / Decepticon Autonomous Hacking Agent for Red Team"
     }
   ]
 }
