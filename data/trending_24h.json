@@ -1,14 +1,14 @@
 {
   "source": "github_trending_daily",
   "window": "24h",
-  "generated_at": "2026-12-06T09:03:25.270263+08:00",
+  "generated_at": "2026-12-06T16:57:53.199741+08:00",
   "count": 14,
   "items": [
     {
       "repo": "VoltAgent/awesome-design-md",
       "url": "https://github.com/VoltAgent/awesome-design-md",
       "stars_today": 1600,
-      "total_stars": 134827,
+      "total_stars": 135236,
       "language": "",
       "description": "Sponsor Star VoltAgent / awesome-design-md A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI."
     },
@@ -16,7 +16,7 @@
       "repo": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
       "stars_today": 1125,
-      "total_stars": 340495,
+      "total_stars": 340778,
       "language": "Shell",
       "description": "Sponsor Star mattpocock / skills Skills for Real Engineers. Straight from my .agents directory."
     },
@@ -24,7 +24,7 @@
       "repo": "thesysdev/openui",
       "url": "https://github.com/thesysdev/openui",
       "stars_today": 964,
-      "total_stars": 18223,
+      "total_stars": 18575,
       "language": "TypeScript",
       "description": "Star thesysdev / openui The Open Standard for Generative UI"
     },
@@ -32,7 +32,7 @@
       "repo": "Niko1221/Strata",
       "url": "https://github.com/Niko1221/Strata",
       "stars_today": 804,
-      "total_stars": 52005,
+      "total_stars": 52414,
       "language": "C++",
       "description": "Sponsor Star Niko1221 / Strata Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware."
     },
@@ -40,7 +40,7 @@
       "repo": "Infisical/infisical",
       "url": "https://github.com/Infisical/infisical",
       "stars_today": 499,
-      "total_stars": 31976,
+      "total_stars": 32182,
       "language": "TypeScript",
       "description": "Sponsor Star Infisical / infisical Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents."
     },
@@ -48,7 +48,7 @@
       "repo": "Alishahryar1/free-claude-code",
       "url": "https://github.com/Alishahryar1/free-claude-code",
       "stars_today": 397,
-      "total_stars": 77286,
+      "total_stars": 77557,
       "language": "Python",
       "description": "Star Alishahryar1 / free-claude-code Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)"
     },
@@ -56,7 +56,7 @@
       "repo": "ChromeDevTools/chrome-devtools-mcp",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "stars_today": 345,
-      "total_stars": 60984,
+      "total_stars": 61115,
       "language": "TypeScript",
       "description": "Star ChromeDevTools / chrome-devtools-mcp Chrome DevTools for coding agents"
     },
@@ -64,7 +64,7 @@
       "repo": "bitcoin/bitcoin",
       "url": "https://github.com/bitcoin/bitcoin",
       "stars_today": 307,
-      "total_stars": 91313,
+      "total_stars": 91384,
       "language": "C++",
       "description": "Star bitcoin / bitcoin Bitcoin Core integration/staging tree"
     },
@@ -72,7 +72,7 @@
       "repo": "cursor/plugins",
       "url": "https://github.com/cursor/plugins",
       "stars_today": 274,
-      "total_stars": 21899,
+      "total_stars": 21990,
       "language": "TypeScript",
       "description": "Star cursor / plugins Cursor plugin specification and official plugins"
     },
@@ -80,7 +80,7 @@
       "repo": "unslothai/unsloth",
       "url": "https://github.com/unslothai/unsloth",
       "stars_today": 181,
-      "total_stars": 81222,
+      "total_stars": 81369,
       "language": "Python",
       "description": "Sponsor Star unslothai / unsloth Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
     },
@@ -88,7 +88,7 @@
       "repo": "ggml-org/llama.cpp",
       "url": "https://github.com/ggml-org/llama.cpp",
       "stars_today": 173,
-      "total_stars": 137642,
+      "total_stars": 137772,
       "language": "C++",
       "description": "Star ggml-org / llama.cpp LLM inference in C/C++"
     },
@@ -96,7 +96,7 @@
       "repo": "ArnasDon/wacrm",
       "url": "https://github.com/ArnasDon/wacrm",
       "stars_today": 167,
-      "total_stars": 3272,
+      "total_stars": 3362,
       "language": "TypeScript",
       "description": "Star ArnasDon / wacrm Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it."
     },
@@ -104,7 +104,7 @@
       "repo": "jundot/omlx",
       "url": "https://github.com/jundot/omlx",
       "stars_today": 81,
-      "total_stars": 24484,
+      "total_stars": 24573,
       "language": "Python",
       "description": "Star jundot / omlx LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar"
     },
@@ -112,7 +112,7 @@
       "repo": "figma/mcp-server-guide",
       "url": "https://github.com/figma/mcp-server-guide",
       "stars_today": 14,
-      "total_stars": 2396,
+      "total_stars": 2461,
       "language": "Python",
       "description": "Star figma / mcp-server-guide A guide on how to use the Figma MCP server"
     }
