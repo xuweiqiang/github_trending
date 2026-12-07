@@ -1,14 +1,14 @@
 {
   "source": "github_trending_daily",
   "window": "24h",
-  "generated_at": "2026-12-07T08:23:26.927038+08:00",
+  "generated_at": "2026-12-07T17:56:26.416498+08:00",
   "count": 12,
   "items": [
     {
       "repo": "RinDig/icm-architect",
       "url": "https://github.com/RinDig/icm-architect",
       "stars_today": 2723,
-      "total_stars": 7280,
+      "total_stars": 7795,
       "language": "Python",
       "description": "Star RinDig / icm-architect Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one"
     },
@@ -16,7 +16,7 @@
       "repo": "Niko1221/Strata",
       "url": "https://github.com/Niko1221/Strata",
       "stars_today": 1170,
-      "total_stars": 53805,
+      "total_stars": 55197,
       "language": "C++",
       "description": "Sponsor Star Niko1221 / Strata Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware."
     },
@@ -24,7 +24,7 @@
       "repo": "thesysdev/openui",
       "url": "https://github.com/thesysdev/openui",
       "stars_today": 1056,
-      "total_stars": 19276,
+      "total_stars": 19893,
       "language": "TypeScript",
       "description": "Star thesysdev / openui The Open Standard for Generative UI"
     },
@@ -32,7 +32,7 @@
       "repo": "Infisical/infisical",
       "url": "https://github.com/Infisical/infisical",
       "stars_today": 702,
-      "total_stars": 32575,
+      "total_stars": 32794,
       "language": "TypeScript",
       "description": "Sponsor Star Infisical / infisical Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents."
     },
@@ -40,7 +40,7 @@
       "repo": "unslothai/unsloth",
       "url": "https://github.com/unslothai/unsloth",
       "stars_today": 476,
-      "total_stars": 81656,
+      "total_stars": 81861,
       "language": "Python",
       "description": "Sponsor Star unslothai / unsloth Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
     },
@@ -48,7 +48,7 @@
       "repo": "andrewyng/openworker",
       "url": "https://github.com/andrewyng/openworker",
       "stars_today": 427,
-      "total_stars": 21351,
+      "total_stars": 21718,
       "language": "Python",
       "description": ""
     },
@@ -56,7 +56,7 @@
       "repo": "ChromeDevTools/chrome-devtools-mcp",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "stars_today": 405,
-      "total_stars": 61336,
+      "total_stars": 61551,
       "language": "TypeScript",
       "description": "Star ChromeDevTools / chrome-devtools-mcp Chrome DevTools for coding agents"
     },
@@ -64,7 +64,7 @@
       "repo": "ArnasDon/wacrm",
       "url": "https://github.com/ArnasDon/wacrm",
       "stars_today": 357,
-      "total_stars": 3572,
+      "total_stars": 3755,
       "language": "TypeScript",
       "description": "Star ArnasDon / wacrm Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it."
     },
@@ -72,7 +72,7 @@
       "repo": "jundot/omlx",
       "url": "https://github.com/jundot/omlx",
       "stars_today": 306,
-      "total_stars": 24753,
+      "total_stars": 24876,
       "language": "Python",
       "description": "Star jundot / omlx LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar"
     },
@@ -80,7 +80,7 @@
       "repo": "jesdga95/basalt",
       "url": "https://github.com/jesdga95/basalt",
       "stars_today": 304,
-      "total_stars": 3397,
+      "total_stars": 3697,
       "language": "C++",
       "description": "Sponsor Star jesdga95 / basalt Local inference engine optimized for NVIDIA Blackwell"
     },
@@ -88,7 +88,7 @@
       "repo": "bitcoin/bitcoin",
       "url": "https://github.com/bitcoin/bitcoin",
       "stars_today": 276,
-      "total_stars": 91685,
+      "total_stars": 91931,
       "language": "C++",
       "description": "Star bitcoin / bitcoin Bitcoin Core integration/staging tree"
     },
@@ -96,7 +96,7 @@
       "repo": "BitterSecurity/Decepticon",
       "url": "https://github.com/BitterSecurity/Decepticon",
       "stars_today": 73,
-      "total_stars": 7801,
+      "total_stars": 8148,
       "language": "Python",
       "description": "Star BitterSecurity / Decepticon Autonomous Hacking Agent for Red Team"
     }
