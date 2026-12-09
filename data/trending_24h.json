@@ -1,166 +1,102 @@
 {
   "source": "github_trending_daily",
   "window": "24h",
-  "generated_at": "2026-12-09T15:44:09.588721+08:00",
-  "count": 20,
+  "generated_at": "2026-12-10T07:31:01.466862+08:00",
+  "count": 12,
   "items": [
-    {
-      "repo": "RinDig/icm-architect",
-      "url": "https://github.com/RinDig/icm-architect",
-      "stars_today": 1709,
-      "total_stars": 10255,
-      "language": "Python",
-      "description": "Star RinDig / icm-architect Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one"
-    },
     {
       "repo": "magnitudedev/magnitude",
       "url": "https://github.com/magnitudedev/magnitude",
-      "stars_today": 1409,
-      "total_stars": 13714,
+      "stars_today": 1585,
+      "total_stars": 14739,
       "language": "Rust",
       "description": "Star magnitudedev / magnitude Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU."
     },
     {
-      "repo": "thesysdev/openui",
-      "url": "https://github.com/thesysdev/openui",
-      "stars_today": 1187,
-      "total_stars": 21791,
-      "language": "TypeScript",
-      "description": "Star thesysdev / openui The Open Standard for Generative UI"
+      "repo": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "stars_today": 1563,
+      "total_stars": 68327,
+      "language": "Python",
+      "description": "Star hindsightai / hindsight Hindsight: Agent Memory That Learns"
     },
     {
       "repo": "BitterSecurity/Decepticon",
       "url": "https://github.com/BitterSecurity/Decepticon",
-      "stars_today": 714,
-      "total_stars": 9377,
+      "stars_today": 602,
+      "total_stars": 9907,
       "language": "Python",
       "description": "Star BitterSecurity / Decepticon Autonomous Hacking Agent for Red Team"
     },
     {
-      "repo": "jesdga95/basalt",
-      "url": "https://github.com/jesdga95/basalt",
-      "stars_today": 618,
-      "total_stars": 4761,
-      "language": "C++",
-      "description": "Sponsor Star jesdga95 / basalt Local inference engine optimized for NVIDIA Blackwell"
-    },
-    {
-      "repo": "jackwener/OpenCLI",
-      "url": "https://github.com/jackwener/OpenCLI",
-      "stars_today": 575,
-      "total_stars": 32929,
-      "language": "JavaScript",
-      "description": "Sponsor Star jackwener / OpenCLI Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives."
-    },
-    {
-      "repo": "unslothai/unsloth",
-      "url": "https://github.com/unslothai/unsloth",
-      "stars_today": 465,
-      "total_stars": 82633,
-      "language": "Python",
-      "description": "Sponsor Star unslothai / unsloth Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
-    },
-    {
-      "repo": "ChromeDevTools/chrome-devtools-mcp",
-      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "stars_today": 398,
-      "total_stars": 62443,
-      "language": "TypeScript",
-      "description": "Star ChromeDevTools / chrome-devtools-mcp Chrome DevTools for coding agents"
-    },
-    {
-      "repo": "andrewyng/openworker",
-      "url": "https://github.com/andrewyng/openworker",
-      "stars_today": 247,
-      "total_stars": 22323,
-      "language": "Python",
-      "description": ""
-    },
-    {
-      "repo": "rohitg00/ai-engineering-from-scratch",
-      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars_today": 219,
-      "total_stars": 82609,
-      "language": "Python",
-      "description": "Sponsor Star rohitg00 / ai-engineering-from-scratch Learn AI Engineering! Learn it. Build it. Ship it for others."
-    },
-    {
       "repo": "ruvnet/ruflo",
       "url": "https://github.com/ruvnet/ruflo",
-      "stars_today": 129,
-      "total_stars": 83543,
+      "stars_today": 470,
+      "total_stars": 83788,
       "language": "TypeScript",
       "description": "Star ruvnet / ruflo 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated"
     },
     {
-      "repo": "nodejs/node",
-      "url": "https://github.com/nodejs/node",
-      "stars_today": 45,
-      "total_stars": 123786,
-      "language": "JavaScript",
-      "description": "Sponsor Star nodejs / node Node.js JavaScript runtime ✨🐢🚀✨"
+      "repo": "PurpleDoubleD/locally-uncensored",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "stars_today": 463,
+      "total_stars": 6288,
+      "language": "TypeScript",
+      "description": "Sponsor Star PurpleDoubleD / locally-uncensored The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required."
     },
     {
-      "repo": "prometheus/prometheus",
-      "url": "https://github.com/prometheus/prometheus",
-      "stars_today": 43,
-      "total_stars": 68472,
-      "language": "Go",
-      "description": "Star prometheus / prometheus The Prometheus monitoring system and time series database."
+      "repo": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "stars_today": 387,
+      "total_stars": 20580,
+      "language": "Python",
+      "description": "Star langbot-app / LangBot Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow"
     },
     {
-      "repo": "grafana/loki",
-      "url": "https://github.com/grafana/loki",
-      "stars_today": 29,
-      "total_stars": 29591,
-      "language": "Go",
-      "description": "Star grafana / loki Like Prometheus, but for logs."
+      "repo": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "stars_today": 344,
+      "total_stars": 82849,
+      "language": "Python",
+      "description": "Sponsor Star unslothai / unsloth Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
     },
     {
-      "repo": "zeux/meshoptimizer",
-      "url": "https://github.com/zeux/meshoptimizer",
-      "stars_today": 27,
-      "total_stars": 9372,
-      "language": "C++",
-      "description": "Star zeux / meshoptimizer Mesh optimization library that makes meshes smaller and faster to render"
+      "repo": "ethanplusai/sellbird",
+      "url": "https://github.com/ethanplusai/sellbird",
+      "stars_today": 241,
+      "total_stars": 9762,
+      "language": "Python",
+      "description": "Sponsor Star ethanplusai / sellbird Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies."
     },
     {
-      "repo": "goharbor/harbor",
-      "url": "https://github.com/goharbor/harbor",
-      "stars_today": 24,
-      "total_stars": 30121,
-      "language": "Go",
-      "description": "Star goharbor / harbor Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing."
-    },
-    {
-      "repo": "helm/helm",
-      "url": "https://github.com/helm/helm",
-      "stars_today": 23,
-      "total_stars": 30791,
-      "language": "Go",
-      "description": "Star helm / helm The Kubernetes Package Manager"
-    },
-    {
-      "repo": "prettier/prettier",
-      "url": "https://github.com/prettier/prettier",
-      "stars_today": 19,
-      "total_stars": 52770,
-      "language": "JavaScript",
-      "description": "Sponsor Star prettier / prettier Prettier is an opinionated code formatter."
+      "repo": "XiaomingX/ai-money-maker-handbook",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "stars_today": 217,
+      "total_stars": 9662,
+      "language": "CSS",
+      "description": "Star XiaomingX / ai-money-maker-handbook ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights."
     },
     {
       "repo": "elastic/elasticsearch",
       "url": "https://github.com/elastic/elasticsearch",
-      "stars_today": 18,
-      "total_stars": 79163,
+      "stars_today": 196,
+      "total_stars": 79210,
       "language": "Java",
       "description": "Star elastic / elasticsearch Free and Open Source, Distributed, RESTful Search Engine"
     },
     {
+      "repo": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "stars_today": 175,
+      "total_stars": 35371,
+      "language": "JavaScript",
+      "description": "Sponsor Star mksglu / context-mode Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
+    },
+    {
       "repo": "rancher/rancher",
       "url": "https://github.com/rancher/rancher",
-      "stars_today": 14,
-      "total_stars": 26270,
+      "stars_today": 168,
+      "total_stars": 26364,
       "language": "Go",
       "description": "Star rancher / rancher Complete container management platform"
     }
