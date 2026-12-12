@@ -1,18 +1,21 @@
 # GitHub 24h Star 增长榜
 
-- 生成时间: 2026-12-11 15:39:58 +0800
+- 生成时间: 2026-12-12 09:39:03 +0800
 
 | 排名 | 项目 | 24h 增长 | 总 Stars | 链接 |
 |---:|---|---:|---:|---|
-| 1 | `hindsightai/hindsight` | 2235 | 69948 | [跳转](https://github.com/hindsightai/hindsight) |
-| 2 | `magnitudedev/magnitude` | 1741 | 16898 | [跳转](https://github.com/magnitudedev/magnitude) |
-| 3 | `XiaomingX/ai-money-maker-handbook` | 1184 | 11509 | [跳转](https://github.com/XiaomingX/ai-money-maker-handbook) |
-| 4 | `PurpleDoubleD/locally-uncensored` | 1102 | 7681 | [跳转](https://github.com/PurpleDoubleD/locally-uncensored) |
-| 5 | `zed-industries/gpui` | 948 | 4875 | [跳转](https://github.com/zed-industries/gpui) |
-| 6 | `langbot-app/LangBot` | 832 | 22338 | [跳转](https://github.com/langbot-app/LangBot) |
-| 7 | `mksglu/context-mode` | 438 | 36014 | [跳转](https://github.com/mksglu/context-mode) |
-| 8 | `NousResearch/hermes-agent` | 384 | 270435 | [跳转](https://github.com/NousResearch/hermes-agent) |
-| 9 | `koala73/worldmonitor` | 239 | 92498 | [跳转](https://github.com/koala73/worldmonitor) |
-| 10 | `elastic/elasticsearch` | 238 | 79469 | [跳转](https://github.com/elastic/elasticsearch) |
-| 11 | `MiniMax-AI/minimax-code` | 201 | 3131 | [跳转](https://github.com/MiniMax-AI/minimax-code) |
-| 12 | `forcedotcom/sf-skills` | 6 | 1413 | [跳转](https://github.com/forcedotcom/sf-skills) |
+| 1 | `langbot-app/LangBot` | 1556 | 23080 | [跳转](https://github.com/langbot-app/LangBot) |
+| 2 | `XiaomingX/ai-money-maker-handbook` | 1312 | 12144 | [跳转](https://github.com/XiaomingX/ai-money-maker-handbook) |
+| 3 | `hindsightai/hindsight` | 1279 | 70835 | [跳转](https://github.com/hindsightai/hindsight) |
+| 4 | `zed-industries/gpui` | 1080 | 5424 | [跳转](https://github.com/zed-industries/gpui) |
+| 5 | `koala73/worldmonitor` | 675 | 92947 | [跳转](https://github.com/koala73/worldmonitor) |
+| 6 | `DietrichGebert/ponytail` | 643 | 209435 | [跳转](https://github.com/DietrichGebert/ponytail) |
+| 7 | `xtool-org/xtool` | 530 | 17499 | [跳转](https://github.com/xtool-org/xtool) |
+| 8 | `mksglu/context-mode` | 468 | 36856 | [跳转](https://github.com/mksglu/context-mode) |
+| 9 | `cloudflare/security-audit-skill` | 462 | 85271 | [跳转](https://github.com/cloudflare/security-audit-skill) |
+| 10 | `MiniMax-AI/minimax-code` | 413 | 3340 | [跳转](https://github.com/MiniMax-AI/minimax-code) |
+| 11 | `forcedotcom/sf-skills` | 213 | 1517 | [跳转](https://github.com/forcedotcom/sf-skills) |
+| 12 | `KKKKhazix/khazix-skills` | 178 | 23467 | [跳转](https://github.com/KKKKhazix/khazix-skills) |
+| 13 | `weave-os/router` | 33 | 6036 | [跳转](https://github.com/weave-os/router) |
+| 14 | `MervinPraison/PraisonAI` | 24 | 10049 | [跳转](https://github.com/MervinPraison/PraisonAI) |
+| 15 | `PathOfBuildingCommunity/PathOfBuilding-PoE2` | 17 | 2102 | [跳转](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) |
