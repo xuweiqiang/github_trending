@@ -1,104 +1,104 @@
 {
   "source": "github_trending_daily",
   "window": "24h",
-  "generated_at": "2026-12-13T14:54:24.497620+08:00",
+  "generated_at": "2026-12-14T06:56:41.881711+08:00",
   "count": 12,
   "items": [
     {
       "repo": "twobirdsfly/Hentai-Park",
       "url": "https://github.com/twobirdsfly/Hentai-Park",
-      "stars_today": 1618,
-      "total_stars": 10205,
+      "stars_today": 1651,
+      "total_stars": 11538,
       "language": "TypeScript",
       "description": "Star twobirdsfly / Hentai-Park 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls"
     },
     {
-      "repo": "cloudflare/security-audit-skill",
-      "url": "https://github.com/cloudflare/security-audit-skill",
-      "stars_today": 1416,
-      "total_stars": 86438,
-      "language": "JavaScript",
-      "description": "Star cloudflare / security-audit-skill A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings"
-    },
-    {
-      "repo": "mksglu/context-mode",
-      "url": "https://github.com/mksglu/context-mode",
-      "stars_today": 1274,
-      "total_stars": 38125,
-      "language": "JavaScript",
-      "description": "Sponsor Star mksglu / context-mode Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
-    },
-    {
       "repo": "DietrichGebert/ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
-      "stars_today": 1109,
-      "total_stars": 210896,
+      "stars_today": 1323,
+      "total_stars": 211865,
       "language": "JavaScript",
       "description": "Sponsor Star DietrichGebert / ponytail Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote."
     },
     {
-      "repo": "BaaRai/ARTEX",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "stars_today": 1090,
-      "total_stars": 39523,
-      "language": "Go",
-      "description": "Star BaaRai / ARTEX ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0."
+      "repo": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "stars_today": 1067,
+      "total_stars": 38976,
+      "language": "JavaScript",
+      "description": "Sponsor Star mksglu / context-mode Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
     },
     {
-      "repo": "langbot-app/LangBot",
-      "url": "https://github.com/langbot-app/LangBot",
-      "stars_today": 927,
-      "total_stars": 24104,
-      "language": "Python",
-      "description": "Star langbot-app / LangBot AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica"
-    },
-    {
-      "repo": "zed-industries/gpui",
-      "url": "https://github.com/zed-industries/gpui",
-      "stars_today": 649,
-      "total_stars": 6154,
-      "language": "Rust",
-      "description": "Sponsor Star zed-industries / gpui A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀"
+      "repo": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "stars_today": 835,
+      "total_stars": 86983,
+      "language": "JavaScript",
+      "description": "Star cloudflare / security-audit-skill A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings"
     },
     {
       "repo": "koala73/worldmonitor",
       "url": "https://github.com/koala73/worldmonitor",
-      "stars_today": 607,
-      "total_stars": 93671,
+      "stars_today": 606,
+      "total_stars": 94113,
       "language": "TypeScript",
       "description": "Star koala73 / worldmonitor Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
     },
     {
       "repo": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "stars_today": 342,
-      "total_stars": 271250,
+      "stars_today": 579,
+      "total_stars": 271631,
       "language": "Python",
       "description": "Star NousResearch / hermes-agent The agent that grows with you"
     },
     {
-      "repo": "weave-os/router",
-      "url": "https://github.com/weave-os/router",
-      "stars_today": 293,
-      "total_stars": 6367,
+      "repo": "abhinavxd/libredesk",
+      "url": "https://github.com/abhinavxd/libredesk",
+      "stars_today": 247,
+      "total_stars": 4146,
       "language": "Go",
-      "description": "Star weave-os / router Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change."
+      "description": "Sponsor Star abhinavxd / libredesk Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot."
     },
     {
-      "repo": "CopilotKit/OpenBot",
-      "url": "https://github.com/CopilotKit/OpenBot",
-      "stars_today": 229,
-      "total_stars": 15606,
+      "repo": "AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "stars_today": 193,
+      "total_stars": 40159,
+      "language": "Rust",
+      "description": "Sponsor Star AlexsJones / llmfit Hundreds of models & providers. One command to find what runs on your hardware."
+    },
+    {
+      "repo": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "stars_today": 78,
+      "total_stars": 53359,
       "language": "TypeScript",
-      "description": "Star CopilotKit / OpenBot The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool."
+      "description": "Star KeygraphHQ / shannon Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production."
     },
     {
-      "repo": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
-      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
-      "stars_today": 108,
-      "total_stars": 2217,
-      "language": "Lua",
-      "description": ""
+      "repo": "shiyu-coder/Kronos",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "stars_today": 65,
+      "total_stars": 49046,
+      "language": "Python",
+      "description": "Star shiyu-coder / Kronos Kronos: A Foundation Model for the Language of Financial Markets"
+    },
+    {
+      "repo": "antoniaci/blackbird",
+      "url": "https://github.com/antoniaci/blackbird",
+      "stars_today": 61,
+      "total_stars": 10815,
+      "language": "Python",
+      "description": "Star antoniaci / blackbird An OSINT tool to search for accounts by username and email in social networks."
+    },
+    {
+      "repo": "MervinPraison/PraisonAI",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "stars_today": 27,
+      "total_stars": 10272,
+      "language": "Python",
+      "description": "Star MervinPraison / PraisonAI Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline."
     }
   ]
 }
