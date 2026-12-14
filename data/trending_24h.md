@@ -1,18 +1,19 @@
 # GitHub 24h Star 增长榜
 
-- 生成时间: 2026-12-14 06:56:41 +0800
+- 生成时间: 2026-12-14 18:51:17 +0800
 
 | 排名 | 项目 | 24h 增长 | 总 Stars | 链接 |
 |---:|---|---:|---:|---|
-| 1 | `twobirdsfly/Hentai-Park` | 1651 | 11538 | [跳转](https://github.com/twobirdsfly/Hentai-Park) |
-| 2 | `DietrichGebert/ponytail` | 1323 | 211865 | [跳转](https://github.com/DietrichGebert/ponytail) |
-| 3 | `mksglu/context-mode` | 1067 | 38976 | [跳转](https://github.com/mksglu/context-mode) |
-| 4 | `cloudflare/security-audit-skill` | 835 | 86983 | [跳转](https://github.com/cloudflare/security-audit-skill) |
-| 5 | `koala73/worldmonitor` | 606 | 94113 | [跳转](https://github.com/koala73/worldmonitor) |
-| 6 | `NousResearch/hermes-agent` | 579 | 271631 | [跳转](https://github.com/NousResearch/hermes-agent) |
-| 7 | `abhinavxd/libredesk` | 247 | 4146 | [跳转](https://github.com/abhinavxd/libredesk) |
-| 8 | `AlexsJones/llmfit` | 193 | 40159 | [跳转](https://github.com/AlexsJones/llmfit) |
-| 9 | `KeygraphHQ/shannon` | 78 | 53359 | [跳转](https://github.com/KeygraphHQ/shannon) |
-| 10 | `shiyu-coder/Kronos` | 65 | 49046 | [跳转](https://github.com/shiyu-coder/Kronos) |
-| 11 | `antoniaci/blackbird` | 61 | 10815 | [跳转](https://github.com/antoniaci/blackbird) |
-| 12 | `MervinPraison/PraisonAI` | 27 | 10272 | [跳转](https://github.com/MervinPraison/PraisonAI) |
+| 1 | `heygen-com/hyperframes` | 2731 | 102480 | [跳转](https://github.com/heygen-com/hyperframes) |
+| 2 | `twobirdsfly/Hentai-Park` | 1646 | 13804 | [跳转](https://github.com/twobirdsfly/Hentai-Park) |
+| 3 | `mksglu/context-mode` | 1059 | 39819 | [跳转](https://github.com/mksglu/context-mode) |
+| 4 | `NousResearch/hermes-agent` | 576 | 271957 | [跳转](https://github.com/NousResearch/hermes-agent) |
+| 5 | `Alishahryar1/free-claude-code` | 500 | 79588 | [跳转](https://github.com/Alishahryar1/free-claude-code) |
+| 6 | `AlexsJones/llmfit` | 202 | 40498 | [跳转](https://github.com/AlexsJones/llmfit) |
+| 7 | `Genymobile/scrcpy` | 165 | 157426 | [跳转](https://github.com/Genymobile/scrcpy) |
+| 8 | `abhinavxd/libredesk` | 134 | 4550 | [跳转](https://github.com/abhinavxd/libredesk) |
+| 9 | `openai/skills` | 99 | 29621 | [跳转](https://github.com/openai/skills) |
+| 10 | `horizon-rust/horizon` | 87 | 12218 | [跳转](https://github.com/horizon-rust/horizon) |
+| 11 | `KeygraphHQ/shannon` | 83 | 53748 | [跳转](https://github.com/KeygraphHQ/shannon) |
+| 12 | `openai/openai-cookbook` | 70 | 77914 | [跳转](https://github.com/openai/openai-cookbook) |
+| 13 | `qbittorrent/qBittorrent` | 40 | 42463 | [跳转](https://github.com/qbittorrent/qBittorrent) |

@@ -1,104 +1,112 @@
 {
   "source": "github_trending_daily",
   "window": "24h",
-  "generated_at": "2026-12-14T06:56:41.881711+08:00",
-  "count": 12,
+  "generated_at": "2026-12-14T18:51:17.511843+08:00",
+  "count": 13,
   "items": [
+    {
+      "repo": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "stars_today": 2731,
+      "total_stars": 102480,
+      "language": "TypeScript",
+      "description": "Star heygen-com / hyperframes Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
+    },
     {
       "repo": "twobirdsfly/Hentai-Park",
       "url": "https://github.com/twobirdsfly/Hentai-Park",
-      "stars_today": 1651,
-      "total_stars": 11538,
+      "stars_today": 1646,
+      "total_stars": 13804,
       "language": "TypeScript",
       "description": "Star twobirdsfly / Hentai-Park 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls"
     },
     {
-      "repo": "DietrichGebert/ponytail",
-      "url": "https://github.com/DietrichGebert/ponytail",
-      "stars_today": 1323,
-      "total_stars": 211865,
-      "language": "JavaScript",
-      "description": "Sponsor Star DietrichGebert / ponytail Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote."
-    },
-    {
       "repo": "mksglu/context-mode",
       "url": "https://github.com/mksglu/context-mode",
-      "stars_today": 1067,
-      "total_stars": 38976,
+      "stars_today": 1059,
+      "total_stars": 39819,
       "language": "JavaScript",
       "description": "Sponsor Star mksglu / context-mode Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
     },
     {
-      "repo": "cloudflare/security-audit-skill",
-      "url": "https://github.com/cloudflare/security-audit-skill",
-      "stars_today": 835,
-      "total_stars": 86983,
-      "language": "JavaScript",
-      "description": "Star cloudflare / security-audit-skill A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings"
-    },
-    {
-      "repo": "koala73/worldmonitor",
-      "url": "https://github.com/koala73/worldmonitor",
-      "stars_today": 606,
-      "total_stars": 94113,
-      "language": "TypeScript",
-      "description": "Star koala73 / worldmonitor Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
-    },
-    {
       "repo": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "stars_today": 579,
-      "total_stars": 271631,
+      "stars_today": 576,
+      "total_stars": 271957,
       "language": "Python",
       "description": "Star NousResearch / hermes-agent The agent that grows with you"
     },
     {
-      "repo": "abhinavxd/libredesk",
-      "url": "https://github.com/abhinavxd/libredesk",
-      "stars_today": 247,
-      "total_stars": 4146,
-      "language": "Go",
-      "description": "Sponsor Star abhinavxd / libredesk Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot."
+      "repo": "Alishahryar1/free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "stars_today": 500,
+      "total_stars": 79588,
+      "language": "Python",
+      "description": "Star Alishahryar1 / free-claude-code Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)"
     },
     {
       "repo": "AlexsJones/llmfit",
       "url": "https://github.com/AlexsJones/llmfit",
-      "stars_today": 193,
-      "total_stars": 40159,
+      "stars_today": 202,
+      "total_stars": 40498,
       "language": "Rust",
       "description": "Sponsor Star AlexsJones / llmfit Hundreds of models & providers. One command to find what runs on your hardware."
     },
     {
+      "repo": "Genymobile/scrcpy",
+      "url": "https://github.com/Genymobile/scrcpy",
+      "stars_today": 165,
+      "total_stars": 157426,
+      "language": "C",
+      "description": "Star Genymobile / scrcpy Display and control your Android device"
+    },
+    {
+      "repo": "abhinavxd/libredesk",
+      "url": "https://github.com/abhinavxd/libredesk",
+      "stars_today": 134,
+      "total_stars": 4550,
+      "language": "Go",
+      "description": "Sponsor Star abhinavxd / libredesk Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot."
+    },
+    {
+      "repo": "openai/skills",
+      "url": "https://github.com/openai/skills",
+      "stars_today": 99,
+      "total_stars": 29621,
+      "language": "Python",
+      "description": "Star openai / skills Skills Catalog for Codex"
+    },
+    {
+      "repo": "horizon-rust/horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "stars_today": 87,
+      "total_stars": 12218,
+      "language": "Rust",
+      "description": "Star horizon-rust / horizon Minecraft 26.3 rewritten in Rust."
+    },
+    {
       "repo": "KeygraphHQ/shannon",
       "url": "https://github.com/KeygraphHQ/shannon",
-      "stars_today": 78,
-      "total_stars": 53359,
+      "stars_today": 83,
+      "total_stars": 53748,
       "language": "TypeScript",
       "description": "Star KeygraphHQ / shannon Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production."
     },
     {
-      "repo": "shiyu-coder/Kronos",
-      "url": "https://github.com/shiyu-coder/Kronos",
-      "stars_today": 65,
-      "total_stars": 49046,
-      "language": "Python",
-      "description": "Star shiyu-coder / Kronos Kronos: A Foundation Model for the Language of Financial Markets"
+      "repo": "openai/openai-cookbook",
+      "url": "https://github.com/openai/openai-cookbook",
+      "stars_today": 70,
+      "total_stars": 77914,
+      "language": "Jupyter Notebook",
+      "description": "Star openai / openai-cookbook Examples and guides for using the OpenAI API"
     },
     {
-      "repo": "antoniaci/blackbird",
-      "url": "https://github.com/antoniaci/blackbird",
-      "stars_today": 61,
-      "total_stars": 10815,
-      "language": "Python",
-      "description": "Star antoniaci / blackbird An OSINT tool to search for accounts by username and email in social networks."
-    },
-    {
-      "repo": "MervinPraison/PraisonAI",
-      "url": "https://github.com/MervinPraison/PraisonAI",
-      "stars_today": 27,
-      "total_stars": 10272,
-      "language": "Python",
-      "description": "Star MervinPraison / PraisonAI Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline."
+      "repo": "qbittorrent/qBittorrent",
+      "url": "https://github.com/qbittorrent/qBittorrent",
+      "stars_today": 40,
+      "total_stars": 42463,
+      "language": "C++",
+      "description": "Star qbittorrent / qBittorrent qBittorrent BitTorrent client"
     }
   ]
 }
