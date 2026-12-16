@@ -1,96 +1,104 @@
 {
   "source": "github_trending_daily",
   "window": "24h",
-  "generated_at": "2026-12-16T12:24:48.555083+08:00",
-  "count": 11,
+  "generated_at": "2026-12-17T00:06:06.074660+08:00",
+  "count": 12,
   "items": [
-    {
-      "repo": "heygen-com/hyperframes",
-      "url": "https://github.com/heygen-com/hyperframes",
-      "stars_today": 3193,
-      "total_stars": 107077,
-      "language": "TypeScript",
-      "description": "Star heygen-com / hyperframes Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
-    },
-    {
-      "repo": "twobirdsfly/Hentai-Park",
-      "url": "https://github.com/twobirdsfly/Hentai-Park",
-      "stars_today": 2654,
-      "total_stars": 17635,
-      "language": "TypeScript",
-      "description": "Star twobirdsfly / Hentai-Park 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls"
-    },
     {
       "repo": "BitterSecurity/Decepticon",
       "url": "https://github.com/BitterSecurity/Decepticon",
-      "stars_today": 1685,
-      "total_stars": 16444,
+      "stars_today": 2615,
+      "total_stars": 17420,
       "language": "Python",
       "description": "Star BitterSecurity / Decepticon Autonomous Hacking Agent for Red Team"
     },
     {
-      "repo": "horizon-rust/horizon",
-      "url": "https://github.com/horizon-rust/horizon",
-      "stars_today": 1216,
-      "total_stars": 14134,
-      "language": "Rust",
-      "description": "Star horizon-rust / horizon Minecraft 26.3 rewritten in Rust."
-    },
-    {
-      "repo": "mksglu/context-mode",
-      "url": "https://github.com/mksglu/context-mode",
-      "stars_today": 968,
-      "total_stars": 41323,
-      "language": "JavaScript",
-      "description": "Sponsor Star mksglu / context-mode Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
+      "repo": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "stars_today": 2126,
+      "total_stars": 108107,
+      "language": "TypeScript",
+      "description": "Star heygen-com / hyperframes Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
     },
     {
       "repo": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
-      "stars_today": 953,
-      "total_stars": 348502,
+      "stars_today": 1313,
+      "total_stars": 349255,
       "language": "Shell",
       "description": "Sponsor Star mattpocock / skills Skills for Real Engineers. Straight from my .agents directory."
     },
     {
-      "repo": "NousResearch/hermes-agent",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "stars_today": 672,
-      "total_stars": 273118,
-      "language": "Python",
-      "description": "Star NousResearch / hermes-agent The agent that grows with you"
+      "repo": "horizon-rust/horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "stars_today": 1040,
+      "total_stars": 14615,
+      "language": "Rust",
+      "description": "Star horizon-rust / horizon Minecraft 26.3 rewritten in Rust."
     },
     {
       "repo": "danieldaeschle/rusty-teams",
       "url": "https://github.com/danieldaeschle/rusty-teams",
-      "stars_today": 621,
-      "total_stars": 1973,
+      "stars_today": 830,
+      "total_stars": 2399,
       "language": "Rust",
-      "description": "Star danieldaeschle / rusty-teams A fast, native Microsoft Teams chat client."
-    },
-    {
-      "repo": "obra/superpowers",
-      "url": "https://github.com/obra/superpowers",
-      "stars_today": 588,
-      "total_stars": 338643,
-      "language": "Shell",
-      "description": "Sponsor Star obra / superpowers An agentic skills framework & software development methodology that works."
+      "description": "Sponsor Star danieldaeschle / rusty-teams A fast, native Microsoft Teams chat client."
     },
     {
       "repo": "openai/plugins",
       "url": "https://github.com/openai/plugins",
-      "stars_today": 106,
-      "total_stars": 9306,
+      "stars_today": 621,
+      "total_stars": 9713,
       "language": "JavaScript",
       "description": "Star openai / plugins OpenAI Plugins"
     },
     {
-      "repo": "shiyu-coder/Kronos",
-      "url": "https://github.com/shiyu-coder/Kronos",
-      "stars_today": 76,
-      "total_stars": 49507,
+      "repo": "Zaneris/passenger",
+      "url": "https://github.com/Zaneris/passenger",
+      "stars_today": 521,
+      "total_stars": 1764,
+      "language": "C#",
+      "description": "Star Zaneris / passenger An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents."
+    },
+    {
+      "repo": "jamwithai/production-agentic-rag-course",
+      "url": "https://github.com/jamwithai/production-agentic-rag-course",
+      "stars_today": 170,
+      "total_stars": 10768,
       "language": "Python",
-      "description": "Star shiyu-coder / Kronos Kronos: A Foundation Model for the Language of Financial Markets"
+      "description": ""
+    },
+    {
+      "repo": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "stars_today": 160,
+      "total_stars": 70908,
+      "language": "HTML",
+      "description": "Star shanraisshan / claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect"
+    },
+    {
+      "repo": "gofiber/fiber",
+      "url": "https://github.com/gofiber/fiber",
+      "stars_today": 124,
+      "total_stars": 40565,
+      "language": "Go",
+      "description": "Sponsor Star gofiber / fiber ⚡️ Express inspired web framework written in Go"
+    },
+    {
+      "repo": "aquasecurity/trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "stars_today": 77,
+      "total_stars": 40359,
+      "language": "Go",
+      "description": "Star aquasecurity / trivy Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more"
+    },
+    {
+      "repo": "vllm-project/vllm-ascend",
+      "url": "https://github.com/vllm-project/vllm-ascend",
+      "stars_today": 6,
+      "total_stars": 3323,
+      "language": "Python",
+      "description": "Sponsor Star vllm-project / vllm-ascend Community maintained hardware plugin for vLLM on Huawei Ascend"
     }
   ]
 }
