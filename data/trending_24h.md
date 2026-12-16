@@ -1,19 +1,17 @@
 # GitHub 24h Star 增长榜
 
-- 生成时间: 2026-12-15 16:45:37 +0800
+- 生成时间: 2026-12-16 12:24:48 +0800
 
 | 排名 | 项目 | 24h 增长 | 总 Stars | 链接 |
 |---:|---|---:|---:|---|
-| 1 | `twobirdsfly/Hentai-Park` | 3377 | 16137 | [跳转](https://github.com/twobirdsfly/Hentai-Park) |
-| 2 | `mksglu/context-mode` | 1527 | 40682 | [跳转](https://github.com/mksglu/context-mode) |
-| 3 | `heygen-com/hyperframes` | 1514 | 105343 | [跳转](https://github.com/heygen-com/hyperframes) |
-| 4 | `abhinavxd/libredesk` | 768 | 5205 | [跳转](https://github.com/abhinavxd/libredesk) |
-| 5 | `KeygraphHQ/shannon` | 673 | 54298 | [跳转](https://github.com/KeygraphHQ/shannon) |
-| 6 | `NousResearch/hermes-agent` | 671 | 272497 | [跳转](https://github.com/NousResearch/hermes-agent) |
-| 7 | `AlexsJones/llmfit` | 547 | 40957 | [跳转](https://github.com/AlexsJones/llmfit) |
-| 8 | `Alishahryar1/free-claude-code` | 496 | 80250 | [跳转](https://github.com/Alishahryar1/free-claude-code) |
-| 9 | `Genymobile/scrcpy` | 174 | 158054 | [跳转](https://github.com/Genymobile/scrcpy) |
-| 10 | `openai/skills` | 95 | 30062 | [跳转](https://github.com/openai/skills) |
-| 11 | `horizon-rust/horizon` | 85 | 13330 | [跳转](https://github.com/horizon-rust/horizon) |
-| 12 | `openai/openai-cookbook` | 61 | 78279 | [跳转](https://github.com/openai/openai-cookbook) |
-| 13 | `qbittorrent/qBittorrent` | 45 | 42716 | [跳转](https://github.com/qbittorrent/qBittorrent) |
+| 1 | `heygen-com/hyperframes` | 3193 | 107077 | [跳转](https://github.com/heygen-com/hyperframes) |
+| 2 | `twobirdsfly/Hentai-Park` | 2654 | 17635 | [跳转](https://github.com/twobirdsfly/Hentai-Park) |
+| 3 | `BitterSecurity/Decepticon` | 1685 | 16444 | [跳转](https://github.com/BitterSecurity/Decepticon) |
+| 4 | `horizon-rust/horizon` | 1216 | 14134 | [跳转](https://github.com/horizon-rust/horizon) |
+| 5 | `mksglu/context-mode` | 968 | 41323 | [跳转](https://github.com/mksglu/context-mode) |
+| 6 | `mattpocock/skills` | 953 | 348502 | [跳转](https://github.com/mattpocock/skills) |
+| 7 | `NousResearch/hermes-agent` | 672 | 273118 | [跳转](https://github.com/NousResearch/hermes-agent) |
+| 8 | `danieldaeschle/rusty-teams` | 621 | 1973 | [跳转](https://github.com/danieldaeschle/rusty-teams) |
+| 9 | `obra/superpowers` | 588 | 338643 | [跳转](https://github.com/obra/superpowers) |
+| 10 | `openai/plugins` | 106 | 9306 | [跳转](https://github.com/openai/plugins) |
+| 11 | `shiyu-coder/Kronos` | 76 | 49507 | [跳转](https://github.com/shiyu-coder/Kronos) |
