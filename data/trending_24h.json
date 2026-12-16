@@ -1,14 +1,14 @@
 {
   "source": "github_trending_daily",
   "window": "24h",
-  "generated_at": "2026-12-17T00:06:06.074660+08:00",
+  "generated_at": "2026-12-17T07:07:13.038314+08:00",
   "count": 12,
   "items": [
     {
       "repo": "BitterSecurity/Decepticon",
       "url": "https://github.com/BitterSecurity/Decepticon",
       "stars_today": 2615,
-      "total_stars": 17420,
+      "total_stars": 17846,
       "language": "Python",
       "description": "Star BitterSecurity / Decepticon Autonomous Hacking Agent for Red Team"
     },
@@ -16,7 +16,7 @@
       "repo": "heygen-com/hyperframes",
       "url": "https://github.com/heygen-com/hyperframes",
       "stars_today": 2126,
-      "total_stars": 108107,
+      "total_stars": 108492,
       "language": "TypeScript",
       "description": "Star heygen-com / hyperframes Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
     },
@@ -24,7 +24,7 @@
       "repo": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
       "stars_today": 1313,
-      "total_stars": 349255,
+      "total_stars": 349534,
       "language": "Shell",
       "description": "Sponsor Star mattpocock / skills Skills for Real Engineers. Straight from my .agents directory."
     },
@@ -32,15 +32,23 @@
       "repo": "horizon-rust/horizon",
       "url": "https://github.com/horizon-rust/horizon",
       "stars_today": 1040,
-      "total_stars": 14615,
+      "total_stars": 14788,
       "language": "Rust",
       "description": "Star horizon-rust / horizon Minecraft 26.3 rewritten in Rust."
+    },
+    {
+      "repo": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "stars_today": 899,
+      "total_stars": 71221,
+      "language": "HTML",
+      "description": "Star shanraisshan / claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect"
     },
     {
       "repo": "danieldaeschle/rusty-teams",
       "url": "https://github.com/danieldaeschle/rusty-teams",
       "stars_today": 830,
-      "total_stars": 2399,
+      "total_stars": 2575,
       "language": "Rust",
       "description": "Sponsor Star danieldaeschle / rusty-teams A fast, native Microsoft Teams chat client."
     },
@@ -48,7 +56,7 @@
       "repo": "openai/plugins",
       "url": "https://github.com/openai/plugins",
       "stars_today": 621,
-      "total_stars": 9713,
+      "total_stars": 10033,
       "language": "JavaScript",
       "description": "Star openai / plugins OpenAI Plugins"
     },
@@ -56,7 +64,7 @@
       "repo": "Zaneris/passenger",
       "url": "https://github.com/Zaneris/passenger",
       "stars_today": 521,
-      "total_stars": 1764,
+      "total_stars": 1868,
       "language": "C#",
       "description": "Star Zaneris / passenger An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents."
     },
@@ -64,23 +72,15 @@
       "repo": "jamwithai/production-agentic-rag-course",
       "url": "https://github.com/jamwithai/production-agentic-rag-course",
       "stars_today": 170,
-      "total_stars": 10768,
+      "total_stars": 10874,
       "language": "Python",
       "description": ""
-    },
-    {
-      "repo": "shanraisshan/claude-code-best-practice",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "stars_today": 160,
-      "total_stars": 70908,
-      "language": "HTML",
-      "description": "Star shanraisshan / claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect"
     },
     {
       "repo": "gofiber/fiber",
       "url": "https://github.com/gofiber/fiber",
       "stars_today": 124,
-      "total_stars": 40565,
+      "total_stars": 40654,
       "language": "Go",
       "description": "Sponsor Star gofiber / fiber ⚡️ Express inspired web framework written in Go"
     },
@@ -88,7 +88,7 @@
       "repo": "aquasecurity/trivy",
       "url": "https://github.com/aquasecurity/trivy",
       "stars_today": 77,
-      "total_stars": 40359,
+      "total_stars": 40462,
       "language": "Go",
       "description": "Star aquasecurity / trivy Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more"
     },
@@ -96,7 +96,7 @@
       "repo": "vllm-project/vllm-ascend",
       "url": "https://github.com/vllm-project/vllm-ascend",
       "stars_today": 6,
-      "total_stars": 3323,
+      "total_stars": 3348,
       "language": "Python",
       "description": "Sponsor Star vllm-project / vllm-ascend Community maintained hardware plugin for vLLM on Huawei Ascend"
     }
