@@ -1,14 +1,14 @@
 {
   "source": "github_trending_daily",
   "window": "24h",
-  "generated_at": "2026-12-18T00:42:16.539785+08:00",
+  "generated_at": "2026-12-18T05:20:29.022802+08:00",
   "count": 11,
   "items": [
     {
       "repo": "BitterSecurity/Decepticon",
       "url": "https://github.com/BitterSecurity/Decepticon",
       "stars_today": 1432,
-      "total_stars": 18819,
+      "total_stars": 19047,
       "language": "Python",
       "description": "Star BitterSecurity / Decepticon Autonomous Hacking Agent for Red Team"
     },
@@ -16,7 +16,7 @@
       "repo": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
       "stars_today": 1341,
-      "total_stars": 350537,
+      "total_stars": 350737,
       "language": "Shell",
       "description": "Sponsor Star mattpocock / skills Skills for Real Engineers. Straight from my .agents directory."
     },
@@ -24,7 +24,7 @@
       "repo": "shanraisshan/claude-code-best-practice",
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "stars_today": 1270,
-      "total_stars": 72182,
+      "total_stars": 72379,
       "language": "HTML",
       "description": "Star shanraisshan / claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect"
     },
@@ -32,7 +32,7 @@
       "repo": "openai/plugins",
       "url": "https://github.com/openai/plugins",
       "stars_today": 1238,
-      "total_stars": 10954,
+      "total_stars": 11126,
       "language": "JavaScript",
       "description": "Star openai / plugins OpenAI Plugins"
     },
@@ -40,7 +40,7 @@
       "repo": "danieldaeschle/rusty-teams",
       "url": "https://github.com/danieldaeschle/rusty-teams",
       "stars_today": 669,
-      "total_stars": 2960,
+      "total_stars": 3023,
       "language": "Rust",
       "description": "Sponsor Star danieldaeschle / rusty-teams A fast, native Microsoft Teams chat client."
     },
@@ -48,7 +48,7 @@
       "repo": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
       "stars_today": 576,
-      "total_stars": 339599,
+      "total_stars": 339731,
       "language": "Shell",
       "description": "Sponsor Star obra / superpowers An agentic skills framework & software development methodology that works."
     },
@@ -56,7 +56,7 @@
       "repo": "gofiber/fiber",
       "url": "https://github.com/gofiber/fiber",
       "stars_today": 388,
-      "total_stars": 40892,
+      "total_stars": 40937,
       "language": "Go",
       "description": "Sponsor Star gofiber / fiber ⚡️ Express inspired web framework written in Go"
     },
@@ -64,7 +64,7 @@
       "repo": "Zaneris/passenger",
       "url": "https://github.com/Zaneris/passenger",
       "stars_today": 388,
-      "total_stars": 2089,
+      "total_stars": 2138,
       "language": "C#",
       "description": "Star Zaneris / passenger A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use."
     },
@@ -72,7 +72,7 @@
       "repo": "aquasecurity/trivy",
       "url": "https://github.com/aquasecurity/trivy",
       "stars_today": 366,
-      "total_stars": 40724,
+      "total_stars": 40776,
       "language": "Go",
       "description": "Star aquasecurity / trivy Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more"
     },
@@ -80,7 +80,7 @@
       "repo": "commaai/openpilot",
       "url": "https://github.com/commaai/openpilot",
       "stars_today": 264,
-      "total_stars": 65115,
+      "total_stars": 65234,
       "language": "Python",
       "description": "Star commaai / openpilot openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars."
     },
@@ -88,7 +88,7 @@
       "repo": "google-gemini/gemini-skills",
       "url": "https://github.com/google-gemini/gemini-skills",
       "stars_today": 242,
-      "total_stars": 5793,
+      "total_stars": 5888,
       "language": "Python",
       "description": "Star google-gemini / gemini-skills Skills for the Gemini API, SDK and model/agent interactions"
     }
