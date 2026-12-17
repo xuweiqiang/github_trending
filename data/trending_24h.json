@@ -1,104 +1,96 @@
 {
   "source": "github_trending_daily",
   "window": "24h",
-  "generated_at": "2026-12-17T18:08:24.104776+08:00",
-  "count": 12,
+  "generated_at": "2026-12-18T00:42:16.539785+08:00",
+  "count": 11,
   "items": [
     {
       "repo": "BitterSecurity/Decepticon",
       "url": "https://github.com/BitterSecurity/Decepticon",
-      "stars_today": 2614,
-      "total_stars": 18476,
+      "stars_today": 1432,
+      "total_stars": 18819,
       "language": "Python",
       "description": "Star BitterSecurity / Decepticon Autonomous Hacking Agent for Red Team"
     },
     {
-      "repo": "heygen-com/hyperframes",
-      "url": "https://github.com/heygen-com/hyperframes",
-      "stars_today": 2118,
-      "total_stars": 109308,
-      "language": "TypeScript",
-      "description": "Star heygen-com / hyperframes Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
-    },
-    {
       "repo": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
-      "stars_today": 1313,
-      "total_stars": 350163,
+      "stars_today": 1341,
+      "total_stars": 350537,
       "language": "Shell",
       "description": "Sponsor Star mattpocock / skills Skills for Real Engineers. Straight from my .agents directory."
     },
     {
-      "repo": "horizon-rust/horizon",
-      "url": "https://github.com/horizon-rust/horizon",
-      "stars_today": 1040,
-      "total_stars": 15045,
-      "language": "Rust",
-      "description": "Star horizon-rust / horizon Minecraft 26.3 rewritten in Rust."
-    },
-    {
-      "repo": "danieldaeschle/rusty-teams",
-      "url": "https://github.com/danieldaeschle/rusty-teams",
-      "stars_today": 825,
-      "total_stars": 2838,
-      "language": "Rust",
-      "description": "Sponsor Star danieldaeschle / rusty-teams A fast, native Microsoft Teams chat client."
-    },
-    {
       "repo": "shanraisshan/claude-code-best-practice",
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "stars_today": 753,
-      "total_stars": 71823,
+      "stars_today": 1270,
+      "total_stars": 72182,
       "language": "HTML",
       "description": "Star shanraisshan / claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect"
     },
     {
       "repo": "openai/plugins",
       "url": "https://github.com/openai/plugins",
-      "stars_today": 620,
-      "total_stars": 10618,
+      "stars_today": 1238,
+      "total_stars": 10954,
       "language": "JavaScript",
       "description": "Star openai / plugins OpenAI Plugins"
     },
     {
-      "repo": "Zaneris/passenger",
-      "url": "https://github.com/Zaneris/passenger",
-      "stars_today": 523,
-      "total_stars": 2022,
-      "language": "C#",
-      "description": "Star Zaneris / passenger An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents."
+      "repo": "danieldaeschle/rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "stars_today": 669,
+      "total_stars": 2960,
+      "language": "Rust",
+      "description": "Sponsor Star danieldaeschle / rusty-teams A fast, native Microsoft Teams chat client."
     },
     {
-      "repo": "jamwithai/production-agentic-rag-course",
-      "url": "https://github.com/jamwithai/production-agentic-rag-course",
-      "stars_today": 173,
-      "total_stars": 11102,
-      "language": "Python",
-      "description": ""
-    },
-    {
-      "repo": "aquasecurity/trivy",
-      "url": "https://github.com/aquasecurity/trivy",
-      "stars_today": 48,
-      "total_stars": 40640,
-      "language": "Go",
-      "description": "Star aquasecurity / trivy Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more"
+      "repo": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "stars_today": 576,
+      "total_stars": 339599,
+      "language": "Shell",
+      "description": "Sponsor Star obra / superpowers An agentic skills framework & software development methodology that works."
     },
     {
       "repo": "gofiber/fiber",
       "url": "https://github.com/gofiber/fiber",
-      "stars_today": 33,
-      "total_stars": 40820,
+      "stars_today": 388,
+      "total_stars": 40892,
       "language": "Go",
       "description": "Sponsor Star gofiber / fiber ⚡️ Express inspired web framework written in Go"
     },
     {
-      "repo": "vllm-project/vllm-ascend",
-      "url": "https://github.com/vllm-project/vllm-ascend",
-      "stars_today": 6,
-      "total_stars": 3440,
+      "repo": "Zaneris/passenger",
+      "url": "https://github.com/Zaneris/passenger",
+      "stars_today": 388,
+      "total_stars": 2089,
+      "language": "C#",
+      "description": "Star Zaneris / passenger A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use."
+    },
+    {
+      "repo": "aquasecurity/trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "stars_today": 366,
+      "total_stars": 40724,
+      "language": "Go",
+      "description": "Star aquasecurity / trivy Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more"
+    },
+    {
+      "repo": "commaai/openpilot",
+      "url": "https://github.com/commaai/openpilot",
+      "stars_today": 264,
+      "total_stars": 65115,
       "language": "Python",
-      "description": "Sponsor Star vllm-project / vllm-ascend Community maintained hardware plugin for vLLM on Huawei Ascend"
+      "description": "Star commaai / openpilot openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars."
+    },
+    {
+      "repo": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "stars_today": 242,
+      "total_stars": 5793,
+      "language": "Python",
+      "description": "Star google-gemini / gemini-skills Skills for the Gemini API, SDK and model/agent interactions"
     }
   ]
 }
