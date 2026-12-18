@@ -1,14 +1,14 @@
 {
   "source": "github_trending_daily",
   "window": "24h",
-  "generated_at": "2026-12-18T22:01:28.886627+08:00",
+  "generated_at": "2026-12-19T03:01:13.411776+08:00",
   "count": 13,
   "items": [
     {
       "repo": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
       "stars_today": 1242,
-      "total_stars": 351590,
+      "total_stars": 351878,
       "language": "Shell",
       "description": "Sponsor Star mattpocock / skills Skills for Real Engineers. Straight from my .agents directory."
     },
@@ -16,7 +16,7 @@
       "repo": "shanraisshan/claude-code-best-practice",
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "stars_today": 1179,
-      "total_stars": 73147,
+      "total_stars": 73344,
       "language": "HTML",
       "description": "Star shanraisshan / claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect"
     },
@@ -24,15 +24,15 @@
       "repo": "openai/plugins",
       "url": "https://github.com/openai/plugins",
       "stars_today": 1117,
-      "total_stars": 11817,
+      "total_stars": 11916,
       "language": "JavaScript",
       "description": "Star openai / plugins OpenAI Plugins"
     },
     {
       "repo": "Leonxlnx/cinetic",
       "url": "https://github.com/Leonxlnx/cinetic",
-      "stars_today": 812,
-      "total_stars": 3430,
+      "stars_today": 768,
+      "total_stars": 3746,
       "language": "TypeScript",
       "description": "Sponsor Star Leonxlnx / cinetic Cinematic launch films and motion design from code, directed by your coding agent."
     },
@@ -40,7 +40,7 @@
       "repo": "commaai/openpilot",
       "url": "https://github.com/commaai/openpilot",
       "stars_today": 715,
-      "total_stars": 65659,
+      "total_stars": 65751,
       "language": "Python",
       "description": "Star commaai / openpilot openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars."
     },
@@ -48,7 +48,7 @@
       "repo": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
       "stars_today": 715,
-      "total_stars": 340177,
+      "total_stars": 340331,
       "language": "Shell",
       "description": "Sponsor Star obra / superpowers An agentic skills framework & software development methodology that works."
     },
@@ -56,7 +56,7 @@
       "repo": "google-gemini/gemini-skills",
       "url": "https://github.com/google-gemini/gemini-skills",
       "stars_today": 711,
-      "total_stars": 6372,
+      "total_stars": 6497,
       "language": "Python",
       "description": "Star google-gemini / gemini-skills Skills for the Gemini API, SDK and model/agent interactions"
     },
@@ -64,47 +64,47 @@
       "repo": "aquasecurity/trivy",
       "url": "https://github.com/aquasecurity/trivy",
       "stars_today": 320,
-      "total_stars": 40996,
+      "total_stars": 41046,
       "language": "Go",
       "description": "Star aquasecurity / trivy Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more"
     },
     {
       "repo": "unitycatalog/unitycatalog",
       "url": "https://github.com/unitycatalog/unitycatalog",
-      "stars_today": 137,
-      "total_stars": 3825,
+      "stars_today": 112,
+      "total_stars": 3890,
       "language": "Java",
       "description": "Star unitycatalog / unitycatalog Open, Multi-modal Catalog for Data & AI"
     },
     {
-      "repo": "vllm-project/vllm-ascend",
-      "url": "https://github.com/vllm-project/vllm-ascend",
-      "stars_today": 136,
-      "total_stars": 3472,
-      "language": "Python",
-      "description": "Sponsor Star vllm-project / vllm-ascend Community maintained hardware plugin for vLLM on Huawei Ascend"
+      "repo": "php/php-src",
+      "url": "https://github.com/php/php-src",
+      "stars_today": 41,
+      "total_stars": 41966,
+      "language": "C",
+      "description": "Star php / php-src The PHP Interpreter"
     },
     {
       "repo": "NVIDIA/physicsnemo",
       "url": "https://github.com/NVIDIA/physicsnemo",
       "stars_today": 37,
-      "total_stars": 3683,
+      "total_stars": 3763,
       "language": "Python",
       "description": "Star NVIDIA / physicsnemo PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models"
     },
     {
-      "repo": "php/php-src",
-      "url": "https://github.com/php/php-src",
-      "stars_today": 17,
-      "total_stars": 41945,
-      "language": "C",
-      "description": "Star php / php-src The PHP Interpreter"
+      "repo": "vllm-project/vllm-ascend",
+      "url": "https://github.com/vllm-project/vllm-ascend",
+      "stars_today": 30,
+      "total_stars": 3492,
+      "language": "Python",
+      "description": "Sponsor Star vllm-project / vllm-ascend Community maintained hardware plugin for vLLM on Huawei Ascend"
     },
     {
       "repo": "fastrepl/anarlog",
       "url": "https://github.com/fastrepl/anarlog",
       "stars_today": 16,
-      "total_stars": 10301,
+      "total_stars": 10440,
       "language": "Rust",
       "description": "Sponsor Star fastrepl / anarlog Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
     }
