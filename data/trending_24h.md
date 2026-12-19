@@ -1,19 +1,20 @@
 # GitHub 24h Star 增长榜
 
-- 生成时间: 2026-12-19 16:07:44 +0800
+- 生成时间: 2026-12-19 22:20:48 +0800
 
 | 排名 | 项目 | 24h 增长 | 总 Stars | 链接 |
 |---:|---|---:|---:|---|
-| 1 | `mattpocock/skills` | 1243 | 352366 | [跳转](https://github.com/mattpocock/skills) |
-| 2 | `shanraisshan/claude-code-best-practice` | 1184 | 73807 | [跳转](https://github.com/shanraisshan/claude-code-best-practice) |
-| 3 | `openai/plugins` | 1136 | 12126 | [跳转](https://github.com/openai/plugins) |
-| 4 | `commaai/openpilot` | 719 | 65937 | [跳转](https://github.com/commaai/openpilot) |
-| 5 | `google-gemini/gemini-skills` | 718 | 6711 | [跳转](https://github.com/google-gemini/gemini-skills) |
-| 6 | `obra/superpowers` | 712 | 340579 | [跳转](https://github.com/obra/superpowers) |
-| 7 | `Leonxlnx/cinetic` | 677 | 4375 | [跳转](https://github.com/Leonxlnx/cinetic) |
-| 8 | `aquasecurity/trivy` | 323 | 41170 | [跳转](https://github.com/aquasecurity/trivy) |
-| 9 | `unitycatalog/unitycatalog` | 68 | 4131 | [跳转](https://github.com/unitycatalog/unitycatalog) |
-| 10 | `NVIDIA/physicsnemo` | 38 | 3898 | [跳转](https://github.com/NVIDIA/physicsnemo) |
-| 11 | `php/php-src` | 24 | 42009 | [跳转](https://github.com/php/php-src) |
-| 12 | `fastrepl/anarlog` | 24 | 10720 | [跳转](https://github.com/fastrepl/anarlog) |
-| 13 | `vllm-project/vllm-ascend` | 22 | 3532 | [跳转](https://github.com/vllm-project/vllm-ascend) |
+| 1 | `Leonxlnx/cinetic` | 1319 | 4764 | [跳转](https://github.com/Leonxlnx/cinetic) |
+| 2 | `mattpocock/skills` | 1170 | 352681 | [跳转](https://github.com/mattpocock/skills) |
+| 3 | `0x4m4/hexstrike-ai` | 654 | 15482 | [跳转](https://github.com/0x4m4/hexstrike-ai) |
+| 4 | `fastrepl/anarlog` | 598 | 10872 | [跳转](https://github.com/fastrepl/anarlog) |
+| 5 | `google-gemini/gemini-skills` | 464 | 6871 | [跳转](https://github.com/google-gemini/gemini-skills) |
+| 6 | `commaai/openpilot` | 383 | 66038 | [跳转](https://github.com/commaai/openpilot) |
+| 7 | `google/GNM` | 329 | 2462 | [跳转](https://github.com/google/GNM) |
+| 8 | `NVIDIA/physicsnemo` | 305 | 3983 | [跳转](https://github.com/NVIDIA/physicsnemo) |
+| 9 | `seemoo-lab/openhaystack` | 245 | 14780 | [跳转](https://github.com/seemoo-lab/openhaystack) |
+| 10 | `immich-app/immich` | 197 | 122022 | [跳转](https://github.com/immich-app/immich) |
+| 11 | `sickn33/agentic-awesome-skills` | 83 | 51882 | [跳转](https://github.com/sickn33/agentic-awesome-skills) |
+| 12 | `antirez/ds4` | 75 | 24775 | [跳转](https://github.com/antirez/ds4) |
+| 13 | `HKUDS/Vibe-Trading` | 62 | 40402 | [跳转](https://github.com/HKUDS/Vibe-Trading) |
+| 14 | `HiveForensics-AI/knolo-core` | 12 | 321 | [跳转](https://github.com/HiveForensics-AI/knolo-core) |
