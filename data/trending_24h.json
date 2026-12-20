@@ -1,14 +1,14 @@
 {
   "source": "github_trending_daily",
   "window": "24h",
-  "generated_at": "2026-12-20T09:08:00.860923+08:00",
+  "generated_at": "2026-12-20T14:36:21.631947+08:00",
   "count": 14,
   "items": [
     {
       "repo": "Leonxlnx/cinetic",
       "url": "https://github.com/Leonxlnx/cinetic",
       "stars_today": 1319,
-      "total_stars": 5333,
+      "total_stars": 5620,
       "language": "TypeScript",
       "description": "Sponsor Star Leonxlnx / cinetic Cinematic launch films and motion design from code, directed by your coding agent."
     },
@@ -16,7 +16,7 @@
       "repo": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
       "stars_today": 1170,
-      "total_stars": 353070,
+      "total_stars": 353239,
       "language": "Shell",
       "description": "Sponsor Star mattpocock / skills Skills for Real Engineers. Straight from my .agents directory."
     },
@@ -24,7 +24,7 @@
       "repo": "fastrepl/anarlog",
       "url": "https://github.com/fastrepl/anarlog",
       "stars_today": 595,
-      "total_stars": 11100,
+      "total_stars": 11208,
       "language": "Rust",
       "description": "Sponsor Star fastrepl / anarlog Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
     },
@@ -32,7 +32,7 @@
       "repo": "google-gemini/gemini-skills",
       "url": "https://github.com/google-gemini/gemini-skills",
       "stars_today": 464,
-      "total_stars": 7101,
+      "total_stars": 7212,
       "language": "Python",
       "description": "Star google-gemini / gemini-skills Skills for the Gemini API, SDK and model/agent interactions"
     },
@@ -40,7 +40,7 @@
       "repo": "commaai/openpilot",
       "url": "https://github.com/commaai/openpilot",
       "stars_today": 382,
-      "total_stars": 66206,
+      "total_stars": 66270,
       "language": "Python",
       "description": "Star commaai / openpilot openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars."
     },
@@ -48,7 +48,7 @@
       "repo": "google/GNM",
       "url": "https://github.com/google/GNM",
       "stars_today": 351,
-      "total_stars": 2964,
+      "total_stars": 3234,
       "language": "Python",
       "description": "Star google / GNM An open ecosystem of parametric human models and perception stacks, starting with GNM Head."
     },
@@ -56,7 +56,7 @@
       "repo": "NVIDIA/physicsnemo",
       "url": "https://github.com/NVIDIA/physicsnemo",
       "stars_today": 304,
-      "total_stars": 4132,
+      "total_stars": 4185,
       "language": "Python",
       "description": "Star NVIDIA / physicsnemo PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models"
     },
@@ -64,7 +64,7 @@
       "repo": "0x4m4/hexstrike-ai",
       "url": "https://github.com/0x4m4/hexstrike-ai",
       "stars_today": 299,
-      "total_stars": 15755,
+      "total_stars": 15867,
       "language": "Python",
       "description": "Star 0x4m4 / hexstrike-ai HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities."
     },
@@ -72,7 +72,7 @@
       "repo": "immich-app/immich",
       "url": "https://github.com/immich-app/immich",
       "stars_today": 165,
-      "total_stars": 122330,
+      "total_stars": 122464,
       "language": "TypeScript",
       "description": "Star immich-app / immich High performance self-hosted photo and video management solution."
     },
@@ -80,7 +80,7 @@
       "repo": "seemoo-lab/openhaystack",
       "url": "https://github.com/seemoo-lab/openhaystack",
       "stars_today": 128,
-      "total_stars": 14966,
+      "total_stars": 15054,
       "language": "Swift",
       "description": "Star seemoo-lab / openhaystack Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network."
     },
@@ -88,7 +88,7 @@
       "repo": "sickn33/agentic-awesome-skills",
       "url": "https://github.com/sickn33/agentic-awesome-skills",
       "stars_today": 91,
-      "total_stars": 52165,
+      "total_stars": 52291,
       "language": "Python",
       "description": "Sponsor Star sickn33 / agentic-awesome-skills 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins."
     },
@@ -96,7 +96,7 @@
       "repo": "HKUDS/Vibe-Trading",
       "url": "https://github.com/HKUDS/Vibe-Trading",
       "stars_today": 78,
-      "total_stars": 40715,
+      "total_stars": 40834,
       "language": "Python",
       "description": "Star HKUDS / Vibe-Trading \"Vibe-Trading: Your Personal Trading Agent\""
     },
@@ -104,7 +104,7 @@
       "repo": "antirez/ds4",
       "url": "https://github.com/antirez/ds4",
       "stars_today": 77,
-      "total_stars": 24865,
+      "total_stars": 24911,
       "language": "C",
       "description": "Star antirez / ds4 DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm"
     },
@@ -112,7 +112,7 @@
       "repo": "HiveForensics-AI/knolo-core",
       "url": "https://github.com/HiveForensics-AI/knolo-core",
       "stars_today": 21,
-      "total_stars": 464,
+      "total_stars": 532,
       "language": "JavaScript",
       "description": "Sponsor Star HiveForensics-AI / knolo-core The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required."
     }
