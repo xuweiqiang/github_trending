@@ -1,19 +1,21 @@
 # GitHub 24h Star 增长榜
 
-- 生成时间: 2026-12-21 17:12:34 +0800
+- 生成时间: 2026-12-22 03:13:13 +0800
 
 | 排名 | 项目 | 24h 增长 | 总 Stars | 链接 |
 |---:|---|---:|---:|---|
-| 1 | `Leonxlnx/cinetic` | 1369 | 7664 | [跳转](https://github.com/Leonxlnx/cinetic) |
-| 2 | `google/GNM` | 1240 | 5028 | [跳转](https://github.com/google/GNM) |
-| 3 | `immich-app/immich` | 682 | 123277 | [跳转](https://github.com/immich-app/immich) |
-| 4 | `debpalash/VoiceStudio` | 659 | 132141 | [跳转](https://github.com/debpalash/VoiceStudio) |
-| 5 | `sickn33/agentic-awesome-skills` | 613 | 53082 | [跳转](https://github.com/sickn33/agentic-awesome-skills) |
-| 6 | `fastrepl/anarlog` | 533 | 12056 | [跳转](https://github.com/fastrepl/anarlog) |
-| 7 | `openhackai/OpenHack` | 511 | 3385 | [跳转](https://github.com/openhackai/OpenHack) |
-| 8 | `google-research/harness2` | 352 | 31366 | [跳转](https://github.com/google-research/harness2) |
-| 9 | `HiveForensics-AI/knolo-core` | 327 | 1028 | [跳转](https://github.com/HiveForensics-AI/knolo-core) |
-| 10 | `antirez/ds4` | 202 | 25158 | [跳转](https://github.com/antirez/ds4) |
-| 11 | `SnailSploit/Claude-Red` | 188 | 13174 | [跳转](https://github.com/SnailSploit/Claude-Red) |
-| 12 | `1jehuang/jcode` | 180 | 23244 | [跳转](https://github.com/1jehuang/jcode) |
-| 13 | `ag-ui-protocol/ag-ui` | 57 | 23577 | [跳转](https://github.com/ag-ui-protocol/ag-ui) |
+| 1 | `Leonxlnx/cinetic` | 1919 | 8531 | [跳转](https://github.com/Leonxlnx/cinetic) |
+| 2 | `google/GNM` | 1826 | 6307 | [跳转](https://github.com/google/GNM) |
+| 3 | `debpalash/VoiceStudio` | 1738 | 132877 | [跳转](https://github.com/debpalash/VoiceStudio) |
+| 4 | `openhackai/OpenHack` | 1189 | 3873 | [跳转](https://github.com/openhackai/OpenHack) |
+| 5 | `fastrepl/anarlog` | 791 | 12397 | [跳转](https://github.com/fastrepl/anarlog) |
+| 6 | `NVIDIA/garak` | 647 | 11695 | [跳转](https://github.com/NVIDIA/garak) |
+| 7 | `affaan-m/ECC` | 630 | 326191 | [跳转](https://github.com/affaan-m/ECC) |
+| 8 | `MengTo/Skills` | 550 | 12163 | [跳转](https://github.com/MengTo/Skills) |
+| 9 | `deepseek-ai/3FS` | 482 | 11508 | [跳转](https://github.com/deepseek-ai/3FS) |
+| 10 | `HiveForensics-AI/knolo-core` | 471 | 1135 | [跳转](https://github.com/HiveForensics-AI/knolo-core) |
+| 11 | `1jehuang/jcode` | 454 | 23377 | [跳转](https://github.com/1jehuang/jcode) |
+| 12 | `HKUDS/Vibe-Trading` | 302 | 41558 | [跳转](https://github.com/HKUDS/Vibe-Trading) |
+| 13 | `HuskerMinion/techo5` | 158 | 1646 | [跳转](https://github.com/HuskerMinion/techo5) |
+| 14 | `ZhuLinsen/daily_stock_analysis` | 110 | 78050 | [跳转](https://github.com/ZhuLinsen/daily_stock_analysis) |
+| 15 | `scenario-labs/skills` | 102 | 5555 | [跳转](https://github.com/scenario-labs/skills) |
