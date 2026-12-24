@@ -1,26 +1,23 @@
 # GitHub 24h Star 增长榜
 
-- 生成时间: 2026-12-24 11:27:43 +0800
+- 生成时间: 2026-12-24 19:42:03 +0800
 
 | 排名 | 项目 | 24h 增长 | 总 Stars | 链接 |
 |---:|---|---:|---:|---|
-| 1 | `NVIDIA/NOCA` | 2957 | 11294 | [跳转](https://github.com/NVIDIA/NOCA) |
-| 2 | `nextlevelbuilder/ui-ux-pro-max-skill` | 1249 | 168694 | [跳转](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |
-| 3 | `kalil0321/reverse-api-engineer` | 851 | 8776 | [跳转](https://github.com/kalil0321/reverse-api-engineer) |
-| 4 | `ruvnet/RuView` | 649 | 110126 | [跳转](https://github.com/ruvnet/RuView) |
-| 5 | `earendil-works/pi` | 526 | 129035 | [跳转](https://github.com/earendil-works/pi) |
-| 6 | `alibaba/open-code-review` | 414 | 60450 | [跳转](https://github.com/alibaba/open-code-review) |
-| 7 | `mrdoob/three.js` | 150 | 122345 | [跳转](https://github.com/mrdoob/three.js) |
-| 8 | `n8n-io/n8n` | 139 | 215185 | [跳转](https://github.com/n8n-io/n8n) |
-| 9 | `vllm-project/vllm` | 55 | 99447 | [跳转](https://github.com/vllm-project/vllm) |
-| 10 | `golang/go` | 45 | 138421 | [跳转](https://github.com/golang/go) |
-| 11 | `pydantic/pydantic` | 34 | 30214 | [跳转](https://github.com/pydantic/pydantic) |
-| 12 | `appwrite/appwrite` | 34 | 59252 | [跳转](https://github.com/appwrite/appwrite) |
-| 13 | `sveltejs/svelte` | 24 | 90250 | [跳转](https://github.com/sveltejs/svelte) |
-| 14 | `keycloak/keycloak` | 23 | 38624 | [跳转](https://github.com/keycloak/keycloak) |
-| 15 | `apache/kafka` | 17 | 34467 | [跳转](https://github.com/apache/kafka) |
-| 16 | `electron/electron` | 17 | 124541 | [跳转](https://github.com/electron/electron) |
-| 17 | `mlflow/mlflow` | 14 | 29591 | [跳转](https://github.com/mlflow/mlflow) |
-| 18 | `gohugoio/hugo` | 14 | 90920 | [跳转](https://github.com/gohugoio/hugo) |
-| 19 | `mongodb/mongo` | 7 | 28798 | [跳转](https://github.com/mongodb/mongo) |
-| 20 | `dmlc/xgboost` | 5 | 29186 | [跳转](https://github.com/dmlc/xgboost) |
+| 1 | `stablyai/orca` | 3007 | 209659 | [跳转](https://github.com/stablyai/orca) |
+| 2 | `NVIDIA/NOCA` | 2957 | 11681 | [跳转](https://github.com/NVIDIA/NOCA) |
+| 3 | `nextlevelbuilder/ui-ux-pro-max-skill` | 1249 | 169136 | [跳转](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |
+| 4 | `pingdotgg/t3code` | 1050 | 110331 | [跳转](https://github.com/pingdotgg/t3code) |
+| 5 | `hacksider/Deep-Live-Cam` | 864 | 101583 | [跳转](https://github.com/hacksider/Deep-Live-Cam) |
+| 6 | `kalil0321/reverse-api-engineer` | 851 | 9259 | [跳转](https://github.com/kalil0321/reverse-api-engineer) |
+| 7 | `fastrepl/anarlog` | 640 | 13905 | [跳转](https://github.com/fastrepl/anarlog) |
+| 8 | `google-gemini/demolab` | 550 | 8921 | [跳转](https://github.com/google-gemini/demolab) |
+| 9 | `earendil-works/pi` | 526 | 129172 | [跳转](https://github.com/earendil-works/pi) |
+| 10 | `google/skills` | 441 | 27219 | [跳转](https://github.com/google/skills) |
+| 11 | `anthropics/sandbox-runtime` | 429 | 8100 | [跳转](https://github.com/anthropics/sandbox-runtime) |
+| 12 | `anthropics/skills` | 417 | 211511 | [跳转](https://github.com/anthropics/skills) |
+| 13 | `alibaba/open-code-review` | 414 | 60627 | [跳转](https://github.com/alibaba/open-code-review) |
+| 14 | `f/prompts.chat` | 146 | 180762 | [跳转](https://github.com/f/prompts.chat) |
+| 15 | `pydantic/monty` | 124 | 9732 | [跳转](https://github.com/pydantic/monty) |
+| 16 | `BerriAI/litellm` | 80 | 65662 | [跳转](https://github.com/BerriAI/litellm) |
+| 17 | `x119/OpenIHU` | 37 | 168 | [跳转](https://github.com/x119/OpenIHU) |
