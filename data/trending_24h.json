@@ -1,14 +1,14 @@
 {
   "source": "github_trending_daily",
   "window": "24h",
-  "generated_at": "2026-12-28T02:56:59.291932+08:00",
-  "count": 12,
+  "generated_at": "2026-12-28T06:58:06.415714+08:00",
+  "count": 13,
   "items": [
     {
       "repo": "Panniantong/Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
       "stars_today": 1925,
-      "total_stars": 126378,
+      "total_stars": 126580,
       "language": "Python",
       "description": "Star Panniantong / Agent-Reach Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees."
     },
@@ -16,7 +16,7 @@
       "repo": "Thysrael/Horizon",
       "url": "https://github.com/Thysrael/Horizon",
       "stars_today": 1578,
-      "total_stars": 20788,
+      "total_stars": 20960,
       "language": "Python",
       "description": "Star Thysrael / Horizon 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达"
     },
@@ -24,7 +24,7 @@
       "repo": "HeyPuter/everything",
       "url": "https://github.com/HeyPuter/everything",
       "stars_today": 1465,
-      "total_stars": 13976,
+      "total_stars": 14324,
       "language": "JavaScript",
       "description": "Star HeyPuter / everything We're rebuilding and open-sourcing the world’s software from scratch."
     },
@@ -32,7 +32,7 @@
       "repo": "opendatalab/MinerU",
       "url": "https://github.com/opendatalab/MinerU",
       "stars_today": 962,
-      "total_stars": 87015,
+      "total_stars": 87109,
       "language": "Python",
       "description": "Star opendatalab / MinerU Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
     },
@@ -40,7 +40,7 @@
       "repo": "0x0funky/agent-sprite-forge",
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "stars_today": 770,
-      "total_stars": 8804,
+      "total_stars": 8905,
       "language": "Python",
       "description": "Star 0x0funky / agent-sprite-forge Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
     },
@@ -48,7 +48,7 @@
       "repo": "sergebulaev/linkedin-skills",
       "url": "https://github.com/sergebulaev/linkedin-skills",
       "stars_today": 679,
-      "total_stars": 7869,
+      "total_stars": 7997,
       "language": "Python",
       "description": "Star sergebulaev / linkedin-skills Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT."
     },
@@ -56,7 +56,7 @@
       "repo": "google/or-tools",
       "url": "https://github.com/google/or-tools",
       "stars_today": 645,
-      "total_stars": 15851,
+      "total_stars": 15922,
       "language": "C++",
       "description": "Star google / or-tools Google's Operations Research tools:"
     },
@@ -64,7 +64,7 @@
       "repo": "google-gemini/demolab",
       "url": "https://github.com/google-gemini/demolab",
       "stars_today": 505,
-      "total_stars": 11195,
+      "total_stars": 11268,
       "language": "JavaScript",
       "description": "Star google-gemini / demolab Skills, prompts, and scripts used to build and reproduce Gemini model demos"
     },
@@ -72,7 +72,7 @@
       "repo": "openai/whisper",
       "url": "https://github.com/openai/whisper",
       "stars_today": 249,
-      "total_stars": 116161,
+      "total_stars": 116256,
       "language": "Python",
       "description": "Star openai / whisper Robust Speech Recognition via Large-Scale Weak Supervision"
     },
@@ -80,7 +80,7 @@
       "repo": "yushui2022/Moltskin-Browser",
       "url": "https://github.com/yushui2022/Moltskin-Browser",
       "stars_today": 227,
-      "total_stars": 1033,
+      "total_stars": 1116,
       "language": "Python",
       "description": "Star yushui2022 / Moltskin-Browser Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP)."
     },
@@ -88,15 +88,23 @@
       "repo": "NVIDIA/warp",
       "url": "https://github.com/NVIDIA/warp",
       "stars_today": 208,
-      "total_stars": 7970,
+      "total_stars": 8046,
       "language": "Python",
       "description": "Star NVIDIA / warp A Python framework for GPU-accelerated simulation, robotics, and machine learning."
+    },
+    {
+      "repo": "agegr/pi-web",
+      "url": "https://github.com/agegr/pi-web",
+      "stars_today": 196,
+      "total_stars": 9501,
+      "language": "TypeScript",
+      "description": "Star agegr / pi-web Web UI for the pi coding agent"
     },
     {
       "repo": "lusor-ai/lusor",
       "url": "https://github.com/lusor-ai/lusor",
       "stars_today": 46,
-      "total_stars": 1570,
+      "total_stars": 1678,
       "language": "TypeScript",
       "description": "Star lusor-ai / lusor Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale."
     }
