@@ -1,128 +1,104 @@
 {
   "source": "github_trending_daily",
   "window": "24h",
-  "generated_at": "2026-12-27T13:59:57.776424+08:00",
-  "count": 15,
+  "generated_at": "2026-12-27T21:38:10.377722+08:00",
+  "count": 12,
   "items": [
     {
-      "repo": "kalil0321/reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "stars_today": 1380,
-      "total_stars": 13217,
+      "repo": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "stars_today": 1925,
+      "total_stars": 125910,
       "language": "Python",
-      "description": "Star kalil0321 / reverse-api-engineer Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
-    },
-    {
-      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "stars_today": 1299,
-      "total_stars": 173260,
-      "language": "Python",
-      "description": "Star nextlevelbuilder / ui-ux-pro-max-skill An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
+      "description": "Star Panniantong / Agent-Reach Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees."
     },
     {
       "repo": "Thysrael/Horizon",
       "url": "https://github.com/Thysrael/Horizon",
-      "stars_today": 1276,
-      "total_stars": 19911,
+      "stars_today": 1578,
+      "total_stars": 20407,
       "language": "Python",
       "description": "Star Thysrael / Horizon 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达"
     },
     {
-      "repo": "thesysdev/openui",
-      "url": "https://github.com/thesysdev/openui",
-      "stars_today": 938,
-      "total_stars": 26966,
-      "language": "TypeScript",
-      "description": "Star thesysdev / openui The Open Standard for Generative UI"
-    },
-    {
-      "repo": "RxinnotRstar/Rxinns-video-museum",
-      "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
-      "stars_today": 930,
-      "total_stars": 6433,
+      "repo": "HeyPuter/everything",
+      "url": "https://github.com/HeyPuter/everything",
+      "stars_today": 1465,
+      "total_stars": 13259,
       "language": "JavaScript",
-      "description": "Star RxinnotRstar / Rxinns-video-museum 收录某些奇怪的视频。"
-    },
-    {
-      "repo": "future-agi/future-agi",
-      "url": "https://github.com/future-agi/future-agi",
-      "stars_today": 906,
-      "total_stars": 6606,
-      "language": "Python",
-      "description": "Star future-agi / future-agi Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0."
-    },
-    {
-      "repo": "google-gemini/demolab",
-      "url": "https://github.com/google-gemini/demolab",
-      "stars_today": 740,
-      "total_stars": 10888,
-      "language": "JavaScript",
-      "description": "Star google-gemini / demolab Skills, prompts, and scripts used to build and reproduce Gemini model demos"
-    },
-    {
-      "repo": "0x0funky/agent-sprite-forge",
-      "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "stars_today": 512,
-      "total_stars": 8216,
-      "language": "Python",
-      "description": "Star 0x0funky / agent-sprite-forge Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
-    },
-    {
-      "repo": "alibaba/open-code-review",
-      "url": "https://github.com/alibaba/open-code-review",
-      "stars_today": 433,
-      "total_stars": 61987,
-      "language": "Go",
-      "description": "Star alibaba / open-code-review Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible."
-    },
-    {
-      "repo": "anthropics/claude-code-action",
-      "url": "https://github.com/anthropics/claude-code-action",
-      "stars_today": 253,
-      "total_stars": 11075,
-      "language": "TypeScript",
-      "description": ""
-    },
-    {
-      "repo": "google/or-tools",
-      "url": "https://github.com/google/or-tools",
-      "stars_today": 207,
-      "total_stars": 15457,
-      "language": "C++",
-      "description": "Star google / or-tools Google's Operations Research tools:"
-    },
-    {
-      "repo": "meta/astryx",
-      "url": "https://github.com/meta/astryx",
-      "stars_today": 183,
-      "total_stars": 37909,
-      "language": "TypeScript",
-      "description": "Star meta / astryx An open source design system that's fully customizable and agent ready"
-    },
-    {
-      "repo": "agegr/pi-web",
-      "url": "https://github.com/agegr/pi-web",
-      "stars_today": 157,
-      "total_stars": 9371,
-      "language": "TypeScript",
-      "description": "Star agegr / pi-web Web UI for the pi coding agent"
-    },
-    {
-      "repo": "sergebulaev/linkedin-skills",
-      "url": "https://github.com/sergebulaev/linkedin-skills",
-      "stars_today": 71,
-      "total_stars": 7399,
-      "language": "Python",
-      "description": "Star sergebulaev / linkedin-skills Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT."
+      "description": "Star HeyPuter / everything We're rebuilding and open-sourcing the world’s software from scratch."
     },
     {
       "repo": "opendatalab/MinerU",
       "url": "https://github.com/opendatalab/MinerU",
-      "stars_today": 71,
-      "total_stars": 86520,
+      "stars_today": 962,
+      "total_stars": 86792,
       "language": "Python",
       "description": "Star opendatalab / MinerU Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
+    },
+    {
+      "repo": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "stars_today": 770,
+      "total_stars": 8565,
+      "language": "Python",
+      "description": "Star 0x0funky / agent-sprite-forge Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
+    },
+    {
+      "repo": "sergebulaev/linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "stars_today": 679,
+      "total_stars": 7635,
+      "language": "Python",
+      "description": "Star sergebulaev / linkedin-skills Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT."
+    },
+    {
+      "repo": "google/or-tools",
+      "url": "https://github.com/google/or-tools",
+      "stars_today": 645,
+      "total_stars": 15713,
+      "language": "C++",
+      "description": "Star google / or-tools Google's Operations Research tools:"
+    },
+    {
+      "repo": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "stars_today": 505,
+      "total_stars": 11062,
+      "language": "JavaScript",
+      "description": "Star google-gemini / demolab Skills, prompts, and scripts used to build and reproduce Gemini model demos"
+    },
+    {
+      "repo": "openai/whisper",
+      "url": "https://github.com/openai/whisper",
+      "stars_today": 249,
+      "total_stars": 115951,
+      "language": "Python",
+      "description": "Star openai / whisper Robust Speech Recognition via Large-Scale Weak Supervision"
+    },
+    {
+      "repo": "NVIDIA/warp",
+      "url": "https://github.com/NVIDIA/warp",
+      "stars_today": 208,
+      "total_stars": 7815,
+      "language": "Python",
+      "description": "Star NVIDIA / warp A Python framework for GPU-accelerated simulation, robotics, and machine learning."
+    },
+    {
+      "repo": "agegr/pi-web",
+      "url": "https://github.com/agegr/pi-web",
+      "stars_today": 196,
+      "total_stars": 9440,
+      "language": "TypeScript",
+      "description": "Star agegr / pi-web Web UI for the pi coding agent"
+    },
+    {
+      "repo": "lusor-ai/lusor",
+      "url": "https://github.com/lusor-ai/lusor",
+      "stars_today": 46,
+      "total_stars": 1363,
+      "language": "TypeScript",
+      "description": "Star lusor-ai / lusor Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale."
     }
   ]
 }
