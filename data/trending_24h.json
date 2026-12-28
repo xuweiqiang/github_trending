@@ -1,14 +1,14 @@
 {
   "source": "github_trending_daily",
   "window": "24h",
-  "generated_at": "2026-12-28T19:53:14.805795+08:00",
-  "count": 10,
+  "generated_at": "2026-12-29T06:43:02.850581+08:00",
+  "count": 11,
   "items": [
     {
       "repo": "Panniantong/Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
       "stars_today": 2228,
-      "total_stars": 127911,
+      "total_stars": 128552,
       "language": "Python",
       "description": "Star Panniantong / Agent-Reach Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees."
     },
@@ -16,7 +16,7 @@
       "repo": "Thysrael/Horizon",
       "url": "https://github.com/Thysrael/Horizon",
       "stars_today": 1851,
-      "total_stars": 22096,
+      "total_stars": 22586,
       "language": "Python",
       "description": "Star Thysrael / Horizon 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达"
     },
@@ -24,7 +24,7 @@
       "repo": "BitterSecurity/Decepticon",
       "url": "https://github.com/BitterSecurity/Decepticon",
       "stars_today": 1547,
-      "total_stars": 26790,
+      "total_stars": 28054,
       "language": "Python",
       "description": "Star BitterSecurity / Decepticon Autonomous Hacking Agent for Red Team"
     },
@@ -32,23 +32,15 @@
       "repo": "0x0funky/agent-sprite-forge",
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "stars_today": 1490,
-      "total_stars": 9955,
+      "total_stars": 10634,
       "language": "Python",
       "description": "Star 0x0funky / agent-sprite-forge Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
-    },
-    {
-      "repo": "thisnick/agent-wechat",
-      "url": "https://github.com/thisnick/agent-wechat",
-      "stars_today": 1183,
-      "total_stars": 2838,
-      "language": "Rust",
-      "description": "Star thisnick / agent-wechat Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端"
     },
     {
       "repo": "opendatalab/MinerU",
       "url": "https://github.com/opendatalab/MinerU",
       "stars_today": 1076,
-      "total_stars": 87793,
+      "total_stars": 88253,
       "language": "Python",
       "description": "Star opendatalab / MinerU Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
     },
@@ -56,7 +48,7 @@
       "repo": "lusor-ai/lusor",
       "url": "https://github.com/lusor-ai/lusor",
       "stars_today": 922,
-      "total_stars": 2196,
+      "total_stars": 2548,
       "language": "TypeScript",
       "description": "Star lusor-ai / lusor Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale."
     },
@@ -64,15 +56,23 @@
       "repo": "sergebulaev/linkedin-skills",
       "url": "https://github.com/sergebulaev/linkedin-skills",
       "stars_today": 911,
-      "total_stars": 8484,
+      "total_stars": 8880,
       "language": "Python",
       "description": "Star sergebulaev / linkedin-skills Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT."
+    },
+    {
+      "repo": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "stars_today": 873,
+      "total_stars": 3432,
+      "language": "Rust",
+      "description": "Star thisnick / agent-wechat Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端"
     },
     {
       "repo": "NVIDIA/warp",
       "url": "https://github.com/NVIDIA/warp",
       "stars_today": 680,
-      "total_stars": 8413,
+      "total_stars": 8657,
       "language": "Python",
       "description": "Star NVIDIA / warp A Python framework for GPU-accelerated simulation, robotics, and machine learning."
     },
@@ -80,9 +80,17 @@
       "repo": "google/or-tools",
       "url": "https://github.com/google/or-tools",
       "stars_today": 604,
-      "total_stars": 16260,
+      "total_stars": 16496,
       "language": "C++",
       "description": "Star google / or-tools Google's Operations Research tools:"
+    },
+    {
+      "repo": "yushui2022/Moltskin-Browser",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "stars_today": 532,
+      "total_stars": 1654,
+      "language": "Python",
+      "description": "Star yushui2022 / Moltskin-Browser Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP)."
     }
   ]
 }
