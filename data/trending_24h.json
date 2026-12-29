@@ -1,30 +1,22 @@
 {
   "source": "github_trending_daily",
   "window": "24h",
-  "generated_at": "2026-12-29T21:42:33.074191+08:00",
+  "generated_at": "2026-12-30T05:19:54.891183+08:00",
   "count": 11,
   "items": [
     {
       "repo": "BitterSecurity/Decepticon",
       "url": "https://github.com/BitterSecurity/Decepticon",
       "stars_today": 2514,
-      "total_stars": 29456,
+      "total_stars": 30157,
       "language": "Python",
       "description": "Star BitterSecurity / Decepticon Autonomous Hacking Agent for Red Team"
-    },
-    {
-      "repo": "HeyPuter/everything",
-      "url": "https://github.com/HeyPuter/everything",
-      "stars_today": 2380,
-      "total_stars": 16571,
-      "language": "JavaScript",
-      "description": "Star HeyPuter / everything We're rebuilding and open-sourcing the world’s software from scratch."
     },
     {
       "repo": "0x0funky/agent-sprite-forge",
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "stars_today": 2028,
-      "total_stars": 12238,
+      "total_stars": 12842,
       "language": "Python",
       "description": "Star 0x0funky / agent-sprite-forge Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
     },
@@ -32,7 +24,7 @@
       "repo": "thisnick/agent-wechat",
       "url": "https://github.com/thisnick/agent-wechat",
       "stars_today": 1875,
-      "total_stars": 4841,
+      "total_stars": 5064,
       "language": "Rust",
       "description": "Star thisnick / agent-wechat Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端"
     },
@@ -40,7 +32,7 @@
       "repo": "Panniantong/Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
       "stars_today": 1682,
-      "total_stars": 129675,
+      "total_stars": 130117,
       "language": "Python",
       "description": "Star Panniantong / Agent-Reach Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees."
     },
@@ -48,7 +40,7 @@
       "repo": "Thysrael/Horizon",
       "url": "https://github.com/Thysrael/Horizon",
       "stars_today": 1223,
-      "total_stars": 23326,
+      "total_stars": 23669,
       "language": "Python",
       "description": "Star Thysrael / Horizon 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达"
     },
@@ -56,15 +48,23 @@
       "repo": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
       "stars_today": 1073,
-      "total_stars": 360189,
+      "total_stars": 360633,
       "language": "Shell",
       "description": "Sponsor Star mattpocock / skills Skills for Real Engineers. Straight from my .agents directory."
+    },
+    {
+      "repo": "HeyPuter/everything",
+      "url": "https://github.com/HeyPuter/everything",
+      "stars_today": 865,
+      "total_stars": 17256,
+      "language": "JavaScript",
+      "description": "Star HeyPuter / everything We're rebuilding and open-sourcing the world’s software from scratch."
     },
     {
       "repo": "pbakaus/impeccable",
       "url": "https://github.com/pbakaus/impeccable",
       "stars_today": 528,
-      "total_stars": 132553,
+      "total_stars": 132893,
       "language": "Rust",
       "description": "Star pbakaus / impeccable The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships."
     },
@@ -72,7 +72,7 @@
       "repo": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "stars_today": 365,
-      "total_stars": 277201,
+      "total_stars": 277426,
       "language": "Python",
       "description": "Star NousResearch / hermes-agent The agent that grows with you"
     },
@@ -80,7 +80,7 @@
       "repo": "infiniflow/ragflow",
       "url": "https://github.com/infiniflow/ragflow",
       "stars_today": 273,
-      "total_stars": 96434,
+      "total_stars": 96603,
       "language": "Go",
       "description": "Star infiniflow / ragflow RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure."
     },
@@ -88,7 +88,7 @@
       "repo": "shinyobjectz/raea",
       "url": "https://github.com/shinyobjectz/raea",
       "stars_today": 222,
-      "total_stars": 7165,
+      "total_stars": 7613,
       "language": "TypeScript",
       "description": "Star shinyobjectz / raea Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows."
     }
