@@ -1,96 +1,136 @@
 {
   "source": "github_trending_daily",
   "window": "24h",
-  "generated_at": "2026-12-30T17:33:32.744009+08:00",
-  "count": 11,
+  "generated_at": "2026-12-31T01:46:45.800652+08:00",
+  "count": 16,
   "items": [
     {
-      "repo": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "stars_today": 2508,
-      "total_stars": 31085,
-      "language": "Python",
-      "description": "Star BitterSecurity / Decepticon Autonomous Hacking Agent for Red Team"
+      "repo": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "stars_today": 2631,
+      "total_stars": 32294,
+      "language": "TypeScript",
+      "description": "Star cursor / plugins Cursor plugin specification and official plugins"
     },
     {
       "repo": "0x0funky/agent-sprite-forge",
       "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "stars_today": 2086,
-      "total_stars": 14066,
+      "stars_today": 2252,
+      "total_stars": 14567,
       "language": "Python",
       "description": "Star 0x0funky / agent-sprite-forge Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
     },
     {
-      "repo": "thisnick/agent-wechat",
-      "url": "https://github.com/thisnick/agent-wechat",
-      "stars_today": 1877,
-      "total_stars": 5644,
-      "language": "Rust",
-      "description": "Star thisnick / agent-wechat Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端"
-    },
-    {
-      "repo": "Panniantong/Agent-Reach",
-      "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars_today": 1676,
-      "total_stars": 130872,
+      "repo": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "stars_today": 2028,
+      "total_stars": 31703,
       "language": "Python",
-      "description": "Star Panniantong / Agent-Reach Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees."
-    },
-    {
-      "repo": "Thysrael/Horizon",
-      "url": "https://github.com/Thysrael/Horizon",
-      "stars_today": 1197,
-      "total_stars": 24276,
-      "language": "Python",
-      "description": "Star Thysrael / Horizon 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达"
+      "description": "Star BitterSecurity / Decepticon Autonomous Hacking Agent for Red Team"
     },
     {
       "repo": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
-      "stars_today": 1134,
-      "total_stars": 361501,
+      "stars_today": 1703,
+      "total_stars": 362081,
       "language": "Shell",
       "description": "Sponsor Star mattpocock / skills Skills for Real Engineers. Straight from my .agents directory."
     },
     {
-      "repo": "HeyPuter/everything",
-      "url": "https://github.com/HeyPuter/everything",
-      "stars_today": 692,
-      "total_stars": 18374,
-      "language": "JavaScript",
-      "description": "Star HeyPuter / everything We're rebuilding and open-sourcing the world’s software from scratch."
+      "repo": "physicsdolphin/nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "stars_today": 1217,
+      "total_stars": 5543,
+      "language": "Rust",
+      "description": "Star physicsdolphin / nv-uefi-unlocker UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series."
+    },
+    {
+      "repo": "togg53192-cmd/jailbreaks",
+      "url": "https://github.com/togg53192-cmd/jailbreaks",
+      "stars_today": 1158,
+      "total_stars": 32685,
+      "language": "",
+      "description": "Star togg53192-cmd / jailbreaks LIST OF ALL MY JAILBREAKS"
     },
     {
       "repo": "pbakaus/impeccable",
       "url": "https://github.com/pbakaus/impeccable",
-      "stars_today": 561,
-      "total_stars": 133396,
+      "stars_today": 1077,
+      "total_stars": 133773,
       "language": "Rust",
       "description": "Star pbakaus / impeccable The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships."
     },
     {
+      "repo": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "stars_today": 978,
+      "total_stars": 5761,
+      "language": "HTML",
+      "description": "Star thisnick / agent-wechat Paused. Updates: thisnick.me/updates"
+    },
+    {
       "repo": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "stars_today": 390,
-      "total_stars": 277804,
+      "stars_today": 779,
+      "total_stars": 278039,
       "language": "Python",
       "description": "Star NousResearch / hermes-agent The agent that grows with you"
     },
     {
-      "repo": "shinyobjectz/raea",
-      "url": "https://github.com/shinyobjectz/raea",
-      "stars_today": 295,
-      "total_stars": 8530,
-      "language": "TypeScript",
-      "description": "Star shinyobjectz / raea Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows."
-    },
-    {
       "repo": "infiniflow/ragflow",
       "url": "https://github.com/infiniflow/ragflow",
-      "stars_today": 280,
-      "total_stars": 96945,
+      "stars_today": 626,
+      "total_stars": 97104,
       "language": "Go",
       "description": "Star infiniflow / ragflow RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure."
+    },
+    {
+      "repo": "yushui2022/Moltskin-Browser",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "stars_today": 600,
+      "total_stars": 2688,
+      "language": "Python",
+      "description": "Star yushui2022 / Moltskin-Browser Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP)."
+    },
+    {
+      "repo": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "stars_today": 584,
+      "total_stars": 345975,
+      "language": "Shell",
+      "description": "Sponsor Star obra / superpowers An agentic skills framework & software development methodology that works."
+    },
+    {
+      "repo": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "stars_today": 504,
+      "total_stars": 226109,
+      "language": "TypeScript",
+      "description": "Star firecrawl / firecrawl Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
+    },
+    {
+      "repo": "OpenBMB/VoxCPM",
+      "url": "https://github.com/OpenBMB/VoxCPM",
+      "stars_today": 487,
+      "total_stars": 46520,
+      "language": "Python",
+      "description": "Star OpenBMB / VoxCPM VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning"
+    },
+    {
+      "repo": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "stars_today": 487,
+      "total_stars": 89494,
+      "language": "Python",
+      "description": "Star opendatalab / MinerU Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
+    },
+    {
+      "repo": "coreyhaines31/marketingskills",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "stars_today": 409,
+      "total_stars": 69772,
+      "language": "JavaScript",
+      "description": "Sponsor Star coreyhaines31 / marketingskills Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering."
     }
   ]
 }
