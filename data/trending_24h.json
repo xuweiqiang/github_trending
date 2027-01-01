@@ -1,14 +1,14 @@
 {
   "source": "github_trending_daily",
   "window": "24h",
-  "generated_at": "2027-01-01T19:26:42.615176+08:00",
+  "generated_at": "2027-01-02T04:04:02.231271+08:00",
   "count": 15,
   "items": [
     {
       "repo": "physicsdolphin/nv-uefi-unlocker",
       "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
       "stars_today": 1568,
-      "total_stars": 8384,
+      "total_stars": 9246,
       "language": "Rust",
       "description": "Star physicsdolphin / nv-uefi-unlocker UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series."
     },
@@ -16,7 +16,7 @@
       "repo": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
       "stars_today": 1052,
-      "total_stars": 364052,
+      "total_stars": 364550,
       "language": "Shell",
       "description": "Sponsor Star mattpocock / skills Skills for Real Engineers. Straight from my .agents directory."
     },
@@ -24,7 +24,7 @@
       "repo": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "stars_today": 912,
-      "total_stars": 227748,
+      "total_stars": 228164,
       "language": "TypeScript",
       "description": "Star firecrawl / firecrawl Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
     },
@@ -32,7 +32,7 @@
       "repo": "soxoj/maigret",
       "url": "https://github.com/soxoj/maigret",
       "stars_today": 683,
-      "total_stars": 43262,
+      "total_stars": 43594,
       "language": "Python",
       "description": "Sponsor Star soxoj / maigret 🕵️‍♂️ Collect a dossier on a person by username from 30K websites"
     },
@@ -40,7 +40,7 @@
       "repo": "KeygraphHQ/shannon",
       "url": "https://github.com/KeygraphHQ/shannon",
       "stars_today": 450,
-      "total_stars": 56186,
+      "total_stars": 56363,
       "language": "TypeScript",
       "description": "Star KeygraphHQ / shannon Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production."
     },
@@ -48,7 +48,7 @@
       "repo": "DavidHDev/react-bits",
       "url": "https://github.com/DavidHDev/react-bits",
       "stars_today": 374,
-      "total_stars": 56100,
+      "total_stars": 56499,
       "language": "JavaScript",
       "description": "Star DavidHDev / react-bits The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents."
     },
@@ -56,63 +56,63 @@
       "repo": "OpenBMB/MiniCPM-o",
       "url": "https://github.com/OpenBMB/MiniCPM-o",
       "stars_today": 365,
-      "total_stars": 28194,
+      "total_stars": 28305,
       "language": "Python",
       "description": "Star OpenBMB / MiniCPM-o See, listen, and speak while thinking and acting."
-    },
-    {
-      "repo": "google/osv-scanner",
-      "url": "https://github.com/google/osv-scanner",
-      "stars_today": 358,
-      "total_stars": 12372,
-      "language": "Go",
-      "description": "Star google / osv-scanner Vulnerability scanner written in Go which uses the data provided by https://osv.dev"
-    },
-    {
-      "repo": "unslothai/unsloth",
-      "url": "https://github.com/unslothai/unsloth",
-      "stars_today": 336,
-      "total_stars": 86333,
-      "language": "Python",
-      "description": "Sponsor Star unslothai / unsloth Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more."
     },
     {
       "repo": "hatchet-dev/hatchet",
       "url": "https://github.com/hatchet-dev/hatchet",
       "stars_today": 313,
-      "total_stars": 8892,
+      "total_stars": 9068,
       "language": "Go",
       "description": "Star hatchet-dev / hatchet 🪓 An orchestration engine for background tasks, AI agents, and durable workflows"
     },
     {
+      "repo": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "stars_today": 244,
+      "total_stars": 86514,
+      "language": "Python",
+      "description": "Sponsor Star unslothai / unsloth Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more."
+    },
+    {
+      "repo": "huggingface/speech-to-speech",
+      "url": "https://github.com/huggingface/speech-to-speech",
+      "stars_today": 225,
+      "total_stars": 14653,
+      "language": "Python",
+      "description": "Star huggingface / speech-to-speech Build voice agents with open-source models"
+    },
+    {
       "repo": "LadybirdBrowser/ladybird",
       "url": "https://github.com/LadybirdBrowser/ladybird",
-      "stars_today": 303,
-      "total_stars": 73392,
+      "stars_today": 168,
+      "total_stars": 73546,
       "language": "Rust",
       "description": "Star LadybirdBrowser / ladybird Truly independent web browser"
     },
     {
       "repo": "t8y2/motty",
       "url": "https://github.com/t8y2/motty",
-      "stars_today": 271,
-      "total_stars": 6572,
+      "stars_today": 160,
+      "total_stars": 6835,
       "language": "Go",
       "description": "Star t8y2 / motty SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker."
     },
     {
-      "repo": "huggingface/speech-to-speech",
-      "url": "https://github.com/huggingface/speech-to-speech",
-      "stars_today": 258,
-      "total_stars": 14441,
-      "language": "Python",
-      "description": "Star huggingface / speech-to-speech Build voice agents with open-source models"
+      "repo": "google/osv-scanner",
+      "url": "https://github.com/google/osv-scanner",
+      "stars_today": 160,
+      "total_stars": 12554,
+      "language": "Go",
+      "description": "Star google / osv-scanner Vulnerability scanner written in Go which uses the data provided by https://osv.dev"
     },
     {
       "repo": "NVIDIA/SkillEvaluator",
       "url": "https://github.com/NVIDIA/SkillEvaluator",
       "stars_today": 153,
-      "total_stars": 5398,
+      "total_stars": 5714,
       "language": "Python",
       "description": "Star NVIDIA / SkillEvaluator Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository."
     },
@@ -120,7 +120,7 @@
       "repo": "AlexsJones/llmfit",
       "url": "https://github.com/AlexsJones/llmfit",
       "stars_today": 37,
-      "total_stars": 42267,
+      "total_stars": 42398,
       "language": "Rust",
       "description": "Sponsor Star AlexsJones / llmfit Hundreds of models & providers. One command to find what runs on your hardware."
     }
